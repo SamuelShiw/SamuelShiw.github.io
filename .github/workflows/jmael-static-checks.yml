@@ -37,7 +37,7 @@ jobs:
 
           page=Page()
           page.feed(Path('index.html').read_text(encoding='utf-8'))
-          needed={'contenido','inicio','enfoque','proyectos','proceso','perfil','contacto'}
+          needed={'contenido','inicio','proyectos','perfil','contacto'}
           assert needed <= page.ids, f'Missing IDs: {needed-page.ids}'
           assert not (set(page.links)-page.ids), f'Broken anchor links: {set(page.links)-page.ids}'
           for p in page.assets:
@@ -62,8 +62,7 @@ jobs:
                   self.titles = []
                   self.descriptions = 0
                   self.canonicals = 0
-                  self.details = 0
-                  self.summaries = 0
+                  self.project_links = []
               def handle_starttag(self, tag, attrs):
                   a = dict(attrs)
                   if tag == 'h1': self.h1 += 1
@@ -72,8 +71,7 @@ jobs:
                   if tag == 'title': self.titles.append(tag)
                   if tag == 'meta' and a.get('name') == 'description': self.descriptions += 1
                   if tag == 'link' and a.get('rel') == 'canonical': self.canonicals += 1
-                  if tag == 'details': self.details += 1
-                  if tag == 'summary': self.summaries += 1
+                  if tag == 'a' and 'data-project' in a: self.project_links.append(a.get('href', ''))
 
           html = Path('index.html').read_text(encoding='utf-8')
           audit = Audit()
@@ -84,8 +82,9 @@ jobs:
           assert all('alt' in item and item['alt'].strip() for item in audit.imgs)
           assert all({'noopener','noreferrer'} <= set(item.get('rel','').split())
                      for item in audit.external)
-          assert audit.details >= 1 and audit.summaries >= 1
-          for text in ['BRACKET', 'ECOREGISTRO', 'INGENIERÍA', 'CONTACTARME',
+          assert len(audit.project_links) == len(set(audit.project_links)) >= 3
+          assert all(Path(link).is_file() for link in audit.project_links)
+          for text in ['BRACKET', 'EcoRegistro', 'Sobre mí', 'Hablemos',
                        'PROYECTO ACADÉMICO', 'REPRESENTACIÓN CONCEPTUAL']:
               assert text in html, f'Missing honest portfolio content: {text}'
           assert 'https://github.com/SamuelShiw/Software-Dental' not in html, \

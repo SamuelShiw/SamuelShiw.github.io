@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <style>@view-transition { navigation: auto; }</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#191919">
+  <title>Contacto · JMael</title>
+  <meta name="description" content="Cuéntale a J. Samuel qué quieres diseñar, construir o mejorar. Contacto por WhatsApp, correo o teléfono.">
+  <link rel="canonical" href="https://jmael.me/contacto/">
+  <link rel="stylesheet" href="../assets/lenis-1.3.29.css">
+  <link rel="stylesheet" href="../creative-portfolio.css?v=20261127y">
+  <script src="../assets/lenis-1.3.29.min.js" defer></script>
+  <script src="../creative-portfolio.js?v=20261127y" defer></script>
+</head>
+<body class="contact-page">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header" id="inicio">
+    <div class="shell header-inner">
+      <a class="brand" href="../" aria-label="JMael, inicio">jmael<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-primary" hidden>Menú</button>
+      <nav class="site-nav" id="nav-primary" aria-label="Navegación principal">
+        <a href="../proyectos/"><span class="nav-label">Proyectos</span></a>
+        <a href="../sobre-mi/"><span class="nav-label">Sobre mí</span></a>
+        <a href="./" class="case-nav-current" aria-current="page"><span class="nav-label">Contacto</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell inquiry" id="contenido">
+    <div class="inquiry-heading">
+      <h1>Cuéntame tu proyecto.</h1>
+      <img src="../assets/j-samuel-retrato-editorial.webp" alt="Retrato editorial de Samuel" width="1448" height="1086" fetchpriority="high">
+    </div>
+    <div class="inquiry-layout">
+      <form class="inquiry-form" aria-label="Datos de tu proyecto" hidden>
+        <label class="inquiry-field" for="inquiry-name"><span>¿Cómo te llamas?</span><input type="text" id="inquiry-name" name="nombre" autocomplete="name" maxlength="100" placeholder="Tu nombre" required></label>
+        <label class="inquiry-field" for="inquiry-email"><span>¿Cuál es tu correo?</span><input type="email" id="inquiry-email" name="correo" autocomplete="email" maxlength="150" placeholder="nombre@ejemplo.com" required></label>
+        <label class="inquiry-field" for="inquiry-org"><span>¿Para quién es el proyecto? <small>Opcional</small></span><input type="text" id="inquiry-org" name="organizacion" autocomplete="organization" maxlength="100" placeholder="Empresa o negocio"></label>
+        <label class="inquiry-field" for="inquiry-type"><span>¿En qué te puedo ayudar? <small>Opcional</small></span><input type="text" id="inquiry-type" name="tipo" maxlength="120" placeholder="Web, sistema, automatización…"></label>
+        <label class="inquiry-field" for="inquiry-message"><span>Cuéntame qué quieres resolver.</span><textarea id="inquiry-message" name="mensaje" rows="5" maxlength="1600" placeholder="Hola, Samuel. Quiero mejorar…" required></textarea></label>
+        <div class="inquiry-submit">
+          <p>El botón abre WhatsApp con los datos que ingresaste. Puedes revisar el mensaje antes de enviarlo.</p>
+          <button class="contact-primary round-control" type="submit"><span class="round-surface" aria-hidden="true"></span><span class="round-label">Continuar a<br>WhatsApp ↗</span></button>
+        </div>
+      </form>
+      <aside class="inquiry-aside" aria-label="Canales de contacto">
+        <div>
+          <h2>Contacto directo</h2>
+          <address>
+            <a href="mailto:sumailqm10@gmail.com">sumailqm10@gmail.com</a>
+            <a href="tel:+51901036216">+51 901 036 216</a>
+            <a href="https://wa.me/51901036216" target="_blank" rel="noopener noreferrer">Abrir WhatsApp ↗</a>
+          </address>
+        </div>
+        <div>
+          <h2>Ubicación</h2>
+          <p>Puno, Perú</p>
+        </div>
+        <div>
+          <h2>Enlaces</h2>
+          <a href="https://github.com/SamuelShiw" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/j-samuell/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="shell inquiry-footer">
+    <span>JMael · Puno, Perú</span>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+
+  <button class="quick-menu round-control" type="button" aria-label="Menú" aria-haspopup="dialog" aria-controls="quick-drawer" hidden><span class="round-surface" aria-hidden="true"></span><span class="round-label round-menu-icon" aria-hidden="true"></span></button>
+  <dialog class="quick-drawer" id="quick-drawer" aria-label="Menú" data-lenis-prevent>
+    <div class="drawer-top">
+      <h2>Navegación</h2>
+      <form method="dialog">
+        <button class="drawer-close round-control" type="submit" aria-label="Cerrar menú"><span class="round-surface" aria-hidden="true"></span><span class="round-label drawer-close-icon" aria-hidden="true"></span></button>
+      </form>
+    </div>
+    <nav class="drawer-list" aria-label="Navegación rápida">
+      <a href="../#inicio">Inicio</a>
+      <a href="../proyectos/" data-menu-section="#proyectos">Proyectos</a>
+      <a href="../sobre-mi/" data-menu-section="#perfil">Sobre mí</a>
+      <a href="./" data-menu-section="#contacto" aria-current="location">Contacto</a>
+    </nav>
+    <div class="drawer-social">
+      <h3>Enlaces</h3>
+      <a href="https://github.com/SamuelShiw" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/j-samuell/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </dialog>
+  <div class="section-wipe" aria-hidden="true" hidden></div>
+</body>
+</html>

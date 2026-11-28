@@ -10,7 +10,7 @@ Ofrecer una presentación clara a dos audiencias:
 - **Empresas / reclutadores** que quieren conocer experiencia, proyectos, tecnologías y criterio de ingeniería.
 - **Clientes / colaboradores** que necesitan evaluar un desarrollo de software.
 
-El sitio conserva una identidad editorial de fondo oscuro, tipografía condensada y retrato personal, pero prioriza casos reales, contenido verificable y caminos claros para contactar.
+El sitio combina una portada monocromática con el retrato personal, una lista de proyectos y accesos para clientes y reclutadores.
 
 ## Tecnología
 
@@ -19,9 +19,10 @@ GitHub Pages desde `main` y raíz del repositorio; HTML, CSS y JavaScript estát
 Archivos activos:
 - `index.html`: estructura, SEO y contenido.
 - `creative-portfolio.css`: diseño adaptable y estilo editorial.
-- `creative-portfolio.js`: menú móvil, progreso de lectura y mejoras opcionales de movimiento.
+- `creative-portfolio.js`: navegación, transiciones, movimiento y vistas previas de proyectos.
+- `assets/lenis-1.3.29.*`: desplazamiento suave de escritorio con Lenis 1.3.29 y su licencia MIT. Los archivos se sirven localmente.
 - `assets/j-samuel-portrait-lossless.webp` y `assets/j-samuel-alpha.webp`: fotografía y su máscara alineadas en proporción 2:3.
-- `assets/display-bold.otf`: tipografía local (ver `assets/font-license.txt`).
+- Tipografía del sistema, con Helvetica y Arial como alternativas.
 - `CNAME`: dominio personalizado. **No eliminarlo ni cambiarlo**.
 - `robots.txt` / `sitemap.xml`: descubrimiento básico.
 
@@ -50,7 +51,7 @@ También se debe comprobar visualmente en pantallas de escritorio y móvil. Una 
 python -m http.server 8080
 ```
 
-Abrir http://localhost:8080 y verificar navegación, contacto, proyectos, ajustes de movimiento y diseños responsive.
+Abrir http://localhost:8080 y verificar navegación, contacto, proyectos, preferencia de movimiento reducido y diseños responsive.
 
 ## Publicación y rollback
 
