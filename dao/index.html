@@ -23,8 +23,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="DAO. Development, Automation &amp; Optimization. Puno, Juliaca y Lampa.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="dao.css?v=20261130a">
-  <script src="dao.js?v=20261130a" defer></script>
+  <link rel="stylesheet" href="dao.css?v=20261130b">
+  <script src="dao.js?v=20261130b" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -331,13 +331,35 @@
       </ol>
     </div>
 
-    <!-- Tecnologías -->
-    <div class="container stack" data-reveal>
-      <div class="stack__inner">
-        <p class="stack__label">Tecnologías de trabajo</p>
-        <ul class="stack__list" aria-label="Tecnologías de trabajo"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Java</li><li>Android</li><li>SQLite</li><li>Firebase</li></ul>
+    <!-- Stack tecnológico por capas -->
+    <section class="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="stack__panel" data-reveal>
+          <div class="stack__intro">
+            <p class="section__index mono">Stack tecnológico</p>
+            <h2 id="stack-title">Tecnologías con las que se construye.</h2>
+          </div>
+          <ol class="layers">
+          <li class="layer" data-reveal style="--i:0">
+            <p class="layer__head"><span class="layer__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h8M8 16h5"/></svg></span><span class="mono">01</span> Interfaz</p>
+            <ul class="layer__list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li></ul>
+          </li>
+          <li class="layer" data-reveal style="--i:1">
+            <p class="layer__head"><span class="layer__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="7" rx="1.5"/><rect x="4" y="13" width="16" height="7" rx="1.5"/><path d="M8 7.5h.01M8 16.5h.01"/></svg></span><span class="mono">02</span> Backend</p>
+            <ul class="layer__list"><li>Node.js</li><li>Java</li></ul>
+          </li>
+          <li class="layer" data-reveal style="--i:2">
+            <p class="layer__head"><span class="layer__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span><span class="mono">03</span> Datos</p>
+            <ul class="layer__list"><li>PostgreSQL</li><li>SQLite</li><li>Firebase</li></ul>
+          </li>
+          <li class="layer" data-reveal style="--i:3">
+            <p class="layer__head"><span class="layer__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg></span><span class="mono">04</span> Móvil</p>
+            <ul class="layer__list"><li>Android</li></ul>
+          </li>
+          </ol>
+        </div>
       </div>
-    </div>
+    </section>
 
     <!-- 2 · Servicios -->
     <section class="section" id="servicios" aria-labelledby="services-title">
@@ -346,44 +368,66 @@
           <p class="section__index mono">01 · Servicios</p>
           <h2 id="services-title">Tres formas de mejorar tu negocio con tecnología.</h2>
         </header>
-        <div class="services">
-          <article class="card service" id="development" aria-labelledby="pillar-dev" data-reveal style="--i:0">
-            <span class="service__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg></span>
-            <h3 id="pillar-dev">Desarrollo <span lang="en">Development</span></h3>
-            <p class="service__summary">Construir las herramientas que tu negocio necesita.</p>
-            <ul>
-              <li>Software a medida</li>
-              <li>Sistemas de gestión</li>
-              <li>Aplicaciones web</li>
-              <li>Páginas web comerciales</li>
-              <li>Comercio electrónico</li>
-            </ul>
-          </article>
-          <article class="card service" id="automation" aria-labelledby="pillar-auto" data-reveal style="--i:1">
-            <span class="service__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5V12a3 3 0 0 0 3 3h6.5M18 15.5V12a3 3 0 0 0-3-3H8.5"/></svg></span>
-            <h3 id="pillar-auto">Automatización <span lang="en">Automation</span></h3>
-            <p class="service__summary">Que las tareas repetitivas se hagan sin intervención manual.</p>
-            <ul>
-              <li>Automatización de procesos</li>
-              <li>Integraciones entre sistemas</li>
-              <li>Flujos de trabajo</li>
-              <li>Reservas y citas en línea</li>
-              <li>Asistentes digitales</li>
-              <li>Integración de inteligencia artificial</li>
-            </ul>
-          </article>
-          <article class="card service" id="optimization" aria-labelledby="pillar-opt" data-reveal style="--i:2">
-            <span class="service__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 16v-3M12 16V9M17 16V6"/></svg></span>
-            <h3 id="pillar-opt">Optimización <span lang="en">Optimization</span></h3>
-            <p class="service__summary">Mejorar lo que ya existe y decidir con información.</p>
-            <ul>
-              <li>Análisis de procesos</li>
-              <li>Mejora de software existente</li>
-              <li>Análisis de datos</li>
-              <li>Dashboards</li>
-              <li>Experiencia de usuario (UX)</li>
-            </ul>
-          </article>
+        <div class="features">
+        <article class="feature" id="development" aria-labelledby="pillar-dev">
+          <div class="feature__copy" data-reveal>
+            <p class="feature__kicker"><span class="feature__letter">D</span><span class="mono" lang="en">Development</span></p>
+            <h3 id="pillar-dev">Desarrollo</h3>
+            <p class="feature__lead">Construir las herramientas que tu negocio necesita: software a medida, sistemas y páginas web hechos para tu forma de trabajar.</p>
+            <ul class="feature__list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Software a medida</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Sistemas de gestión</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Aplicaciones web</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Páginas web comerciales</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Comercio electrónico</li></ul>
+            <a class="link link--accent" href="#contacto">Consultar un desarrollo <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+          <figure class="feature__visual" data-reveal style="--i:1" aria-hidden="true">
+            <div class="window window--dark">
+              <div class="window__bar"><i></i><i></i><i></i><span>ventas.ts</span></div>
+              <pre class="code"><code><span class="ln"><span class="c">// Registrar una venta y actualizar el inventario</span></span><span class="ln"><span class="k">export async function</span> <span class="f">registrarVenta</span>(pedido: <span class="t">Pedido</span>) {</span><span class="ln">  <span class="k">const</span> venta = <span class="k">await</span> db.ventas.<span class="f">crear</span>(pedido);</span><span class="ln">  <span class="k">await</span> inventario.<span class="f">descontar</span>(pedido.items);</span><span class="ln">  <span class="k">await</span> <span class="f">notificar</span>(pedido.cliente, <span class="s">"Venta registrada"</span>);</span><span class="ln">  <span class="k">return</span> venta;</span><span class="ln">}</span></code></pre>
+            </div>
+            <figcaption class="mono">Vista ilustrativa</figcaption>
+          </figure>
+        </article>
+        <article class="feature feature--flip" id="automation" aria-labelledby="pillar-auto">
+          <div class="feature__copy" data-reveal>
+            <p class="feature__kicker"><span class="feature__letter">A</span><span class="mono" lang="en">Automation</span></p>
+            <h3 id="pillar-auto">Automatización</h3>
+            <p class="feature__lead">Que las tareas repetitivas se hagan sin intervención manual y que tus herramientas trabajen conectadas.</p>
+            <ul class="feature__list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Automatización de procesos</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Integraciones entre sistemas</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Flujos de trabajo</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Reservas y citas en línea</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Asistentes digitales</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Integración de inteligencia artificial</li></ul>
+            <a class="link link--accent" href="#contacto">Consultar una automatización <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+          <figure class="feature__visual" data-reveal style="--i:1" aria-hidden="true">
+            <div class="window">
+              <div class="window__bar"><i></i><i></i><i></i><span>Flujo · Reservas</span><b class="status">Activo</b></div>
+              <ol class="flow">
+                <li class="flow__node"><span class="flow__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg></span><span><small class="mono">Disparador</small>Mensaje de un cliente</span></li>
+                <li class="flow__node"><span class="flow__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><span><small class="mono">Acción</small>Consultar la agenda</span></li>
+                <li class="flow__node"><span class="flow__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span><span><small class="mono">IA</small>Redactar la respuesta</span></li>
+                <li class="flow__node"><span class="flow__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-6 16-3-7z"/></svg></span><span><small class="mono">Resultado</small>Confirmar la reserva</span></li>
+              </ol>
+            </div>
+            <figcaption class="mono">Vista ilustrativa</figcaption>
+          </figure>
+        </article>
+        <article class="feature" id="optimization" aria-labelledby="pillar-opt">
+          <div class="feature__copy" data-reveal>
+            <p class="feature__kicker"><span class="feature__letter">O</span><span class="mono" lang="en">Optimization</span></p>
+            <h3 id="pillar-opt">Optimización</h3>
+            <p class="feature__lead">Mejorar lo que ya existe y decidir con información clara sobre lo que pasa en tu negocio.</p>
+            <ul class="feature__list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Análisis de procesos</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Mejora de software existente</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Análisis de datos</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Dashboards</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Experiencia de usuario (UX)</li></ul>
+            <a class="link link--accent" href="#contacto">Consultar una mejora <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+          <figure class="feature__visual" data-reveal style="--i:1" aria-hidden="true">
+            <div class="window">
+              <div class="window__bar"><i></i><i></i><i></i><span>Panel de operación</span></div>
+              <div class="dash">
+                <div class="dash__kpis"><span><small>Ventas</small><b></b></span><span><small>Pedidos</small><b></b></span><span><small>Atención</small><b></b></span></div>
+                <div class="dash__chart">
+                  <svg viewBox="0 0 300 90" preserveAspectRatio="none"><path class="area" d="M0 70 C40 66 60 52 100 54 S160 34 200 38 S260 18 300 12 V90 H0Z"/><path class="line" d="M0 70 C40 66 60 52 100 54 S160 34 200 38 S260 18 300 12"/></svg>
+                </div>
+                <div class="dash__bars"><i style="--h:38%"></i><i style="--h:52%"></i><i style="--h:46%"></i><i style="--h:64%"></i><i style="--h:58%"></i><i style="--h:72%"></i><i style="--h:68%"></i><i style="--h:84%"></i></div>
+              </div>
+            </div>
+            <figcaption class="mono">Vista ilustrativa</figcaption>
+          </figure>
+        </article>
         </div>
       </div>
     </section>
@@ -396,36 +440,37 @@
           <h2 id="problems-title">Problemas frecuentes que se pueden resolver.</h2>
           <p class="section__intro">No necesitas conocer términos técnicos. Basta con reconocer la situación.</p>
         </header>
-        <ul class="problems">
+        <p class="swipe-hint mono" aria-hidden="true">Desliza para ver más →</p>
+        <ul class="problems" tabindex="0" aria-label="Problemas frecuentes y sus soluciones">
           <li class="card problem" data-reveal style="--i:0">
             <p class="tag tag--d">Desarrollo</p>
-            <h3>La información vive en hojas de cálculo, cuadernos y chats.</h3>
-            <p class="problem__fix"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Un sistema propio reúne clientes, ventas o inventario en un solo lugar.</span></p>
+            <div class="problem__row problem__row--before"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></span><div><small class="mono">Hoy</small><h3>La información vive en hojas de cálculo, cuadernos y chats.</h3></div></div>
+            <div class="problem__row problem__row--after"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><div><small class="mono">Solución</small><p>Un sistema propio reúne clientes, ventas o inventario en un solo lugar.</p></div></div>
           </li>
           <li class="card problem" data-reveal style="--i:1">
             <p class="tag tag--a">Automatización</p>
-            <h3>El equipo repite las mismas tareas todos los días.</h3>
-            <p class="problem__fix"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Los pasos repetitivos se pueden automatizar para dedicar ese tiempo a otra cosa.</span></p>
+            <div class="problem__row problem__row--before"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></span><div><small class="mono">Hoy</small><h3>El equipo repite las mismas tareas todos los días.</h3></div></div>
+            <div class="problem__row problem__row--after"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><div><small class="mono">Solución</small><p>Los pasos repetitivos se pueden automatizar para dedicar ese tiempo a otra cosa.</p></div></div>
           </li>
           <li class="card problem" data-reveal style="--i:2">
             <p class="tag tag--a">Automatización</p>
-            <h3>Las reservas y consultas se pierden entre mensajes.</h3>
-            <p class="problem__fix"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Un sistema de reservas ordena la agenda y reduce las confirmaciones manuales.</span></p>
+            <div class="problem__row problem__row--before"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></span><div><small class="mono">Hoy</small><h3>Las reservas y consultas se pierden entre mensajes.</h3></div></div>
+            <div class="problem__row problem__row--after"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><div><small class="mono">Solución</small><p>Un sistema de reservas ordena la agenda y reduce las confirmaciones manuales.</p></div></div>
           </li>
           <li class="card problem" data-reveal style="--i:0">
             <p class="tag tag--a">Automatización</p>
-            <h3>Las herramientas del negocio no se comunican entre sí.</h3>
-            <p class="problem__fix"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Una integración evita copiar los mismos datos de un programa a otro.</span></p>
+            <div class="problem__row problem__row--before"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></span><div><small class="mono">Hoy</small><h3>Las herramientas del negocio no se comunican entre sí.</h3></div></div>
+            <div class="problem__row problem__row--after"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><div><small class="mono">Solución</small><p>Una integración evita copiar los mismos datos de un programa a otro.</p></div></div>
           </li>
           <li class="card problem" data-reveal style="--i:1">
             <p class="tag tag--o">Optimización</p>
-            <h3>Hay datos, pero no está claro qué dicen.</h3>
-            <p class="problem__fix"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Un dashboard muestra en una sola vista los números que importan para decidir.</span></p>
+            <div class="problem__row problem__row--before"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></span><div><small class="mono">Hoy</small><h3>Hay datos, pero no está claro qué dicen.</h3></div></div>
+            <div class="problem__row problem__row--after"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><div><small class="mono">Solución</small><p>Un dashboard muestra en una sola vista los números que importan para decidir.</p></div></div>
           </li>
           <li class="card problem" data-reveal style="--i:2">
             <p class="tag tag--o">Optimización</p>
-            <h3>El sistema o la web actual es lento o difícil de usar.</h3>
-            <p class="problem__fix"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Revisar el software existente permite corregir lo que frena el trabajo diario.</span></p>
+            <div class="problem__row problem__row--before"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></span><div><small class="mono">Hoy</small><h3>El sistema o la web actual es lento o difícil de usar.</h3></div></div>
+            <div class="problem__row problem__row--after"><span class="problem__state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><div><small class="mono">Solución</small><p>Revisar el software existente permite corregir lo que frena el trabajo diario.</p></div></div>
           </li>
         </ul>
       </div>
@@ -439,11 +484,11 @@
           <h2 id="method-title">Un método claro, de la primera conversación a la entrega.</h2>
         </header>
         <ol class="steps">
-          <li class="step" data-reveal style="--i:0"><span class="step__num">01</span><h3>Entender</h3><p>Conocer cómo funciona hoy el negocio y qué problema hay que resolver.</p></li>
-          <li class="step" data-reveal style="--i:1"><span class="step__num">02</span><h3>Evaluar</h3><p>Revisar opciones, prioridades y alcance antes de proponer una solución.</p></li>
-          <li class="step" data-reveal style="--i:2"><span class="step__num">03</span><h3>Diseñar</h3><p>Definir cómo funcionará la solución y validarla antes de construir.</p></li>
-          <li class="step" data-reveal style="--i:3"><span class="step__num">04</span><h3>Implementar</h3><p>Desarrollar por etapas, con pruebas y avances que se pueden revisar.</p></li>
-          <li class="step" data-reveal style="--i:4"><span class="step__num">05</span><h3>Acompañar</h3><p>Explicar cómo usar la solución y atender los ajustes de la puesta en marcha.</p></li>
+          <li class="step" data-reveal style="--i:0"><span class="step__num">01</span><h3>Entender</h3><p>Conocer cómo funciona hoy el negocio y qué problema hay que resolver.</p><p class="step__out mono">→ Diagnóstico inicial</p></li>
+          <li class="step" data-reveal style="--i:1"><span class="step__num">02</span><h3>Evaluar</h3><p>Revisar opciones, prioridades y alcance antes de proponer una solución.</p><p class="step__out mono">→ Propuesta y alcance</p></li>
+          <li class="step" data-reveal style="--i:2"><span class="step__num">03</span><h3>Diseñar</h3><p>Definir cómo funcionará la solución y validarla antes de construir.</p><p class="step__out mono">→ Diseño validado</p></li>
+          <li class="step" data-reveal style="--i:3"><span class="step__num">04</span><h3>Implementar</h3><p>Desarrollar por etapas, con pruebas y avances que se pueden revisar.</p><p class="step__out mono">→ Entregas por etapas</p></li>
+          <li class="step" data-reveal style="--i:4"><span class="step__num">05</span><h3>Acompañar</h3><p>Explicar cómo usar la solución y atender los ajustes de la puesta en marcha.</p><p class="step__out mono">→ Capacitación y ajustes</p></li>
         </ol>
       </div>
     </section>
@@ -456,10 +501,10 @@
           <h2 id="values-title">Cómo se trabaja en DAO.</h2>
         </header>
         <ul class="values">
-          <li class="card value" data-reveal style="--i:0"><span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg></span><h3>Trato directo</h3><p>Hablas con quien diseña y desarrolla la solución, sin intermediarios.</p></li>
-          <li class="card value" data-reveal style="--i:1"><span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></span><h3>Primero entender</h3><p>Antes de proponer tecnología, se analiza cómo trabaja hoy tu negocio.</p></li>
-          <li class="card value" data-reveal style="--i:2"><span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></svg></span><h3>Avances visibles</h3><p>El trabajo se entrega por etapas que puedes revisar y comentar.</p></li>
-          <li class="card value" data-reveal style="--i:3"><span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><h3>Cerca de ti</h3><p>Atención presencial coordinada en Puno, Juliaca y Lampa, y remota.</p></li>
+          <li class="card value" data-reveal style="--i:0"><p class="value__top"><span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/></svg></span><span class="value__num mono" aria-hidden="true">01</span></p><h3>Trato directo</h3><p>Hablas con quien diseña y desarrolla la solución, sin intermediarios.</p></li>
+          <li class="card value" data-reveal style="--i:1"><p class="value__top"><span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></span><span class="value__num mono" aria-hidden="true">02</span></p><h3>Primero entender</h3><p>Antes de proponer tecnología, se analiza cómo trabaja hoy tu negocio.</p></li>
+          <li class="card value" data-reveal style="--i:2"><p class="value__top"><span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/></svg></span><span class="value__num mono" aria-hidden="true">03</span></p><h3>Avances visibles</h3><p>El trabajo se entrega por etapas que puedes revisar y comentar.</p></li>
+          <li class="card value" data-reveal style="--i:3"><p class="value__top"><span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span class="value__num mono" aria-hidden="true">04</span></p><h3>Cerca de ti</h3><p>Atención presencial coordinada en Puno, Juliaca y Lampa, y remota.</p></li>
         </ul>
       </div>
     </section>
