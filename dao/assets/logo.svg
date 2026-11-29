@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 32" width="98" height="32" role="img" aria-labelledby="dao-logo-title">
+  <title id="dao-logo-title">DAO.</title>
+  <g fill="none" stroke="#161C24" stroke-width="4.2" stroke-linejoin="miter" stroke-linecap="butt">
+    <path d="M4 4.1 V27.9 H10 A11.9 11.9 0 0 0 10 4.1 Z"/>
+    <path d="M28 28 L39.5 4.4 L51 28 M32.6 19.6 H46.4"/>
+    <circle cx="69" cy="16" r="11.9"/>
+  </g>
+  <circle cx="91.5" cy="25.4" r="3.4" fill="#4A6785"/>
+</svg>
