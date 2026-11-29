@@ -1,0 +1,16 @@
+name: SEO checks
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, 'feat/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Metadatos, canonical, enlaces, JSON-LD, sitemap, robots y política de indexación
+        run: python3 .github/scripts/seo_check.py
