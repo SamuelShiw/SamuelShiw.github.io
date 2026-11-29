@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
+# Para excluir una página del índice, usar <meta name="robots" content="noindex">
+# y NO bloquearla aquí: Google debe poder rastrearla para leer esa directiva.
 Sitemap: https://jmael.me/sitemap.xml
