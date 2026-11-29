@@ -124,6 +124,7 @@ a { color: inherit; }
   color: var(--muted); font-size: clamp(1.08rem, 1.6vw, 1.28rem); line-height: 1.55;
 }
 .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 2.25rem; }
+.hero__where { margin-top: 1.25rem; color: var(--muted); font-size: .92rem; }
 
 .hero__note {
   display: grid; gap: 1rem; padding-top: 1.25rem;
