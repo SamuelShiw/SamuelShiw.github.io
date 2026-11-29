@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <style>@view-transition { navigation: auto; }</style>
+  <!-- Mejora progresiva sin desplazamiento (CLS): con JS, :is(.catalog-controls, .catalog-status) se pinta desde el inicio. -->
+  <script>document.documentElement.classList.add("js")</script>
+  <style>html:not(.js) :is(.catalog-controls, .catalog-status) { display: none; }</style>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4f4f1">
   <title>Proyectos de software y aplicaciones web | J. Samuel · JMael</title>
@@ -112,7 +115,7 @@
       <h1>Proyectos de diseño<br>y desarrollo.</h1>
       <p>Aplicaciones y sitios web para operaciones reales, proyectos académicos y trabajo independiente.</p>
     </div>
-    <div class="catalog-controls" hidden>
+    <div class="catalog-controls">
       <div class="catalog-filters" role="group" aria-label="Filtrar proyectos">
         <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
         <button type="button" data-filter="diseno" aria-pressed="false">Diseño</button>
@@ -123,7 +126,7 @@
         <button type="button" data-view="grid" aria-pressed="false">Cuadrícula</button>
       </div>
     </div>
-    <p class="catalog-status" role="status" hidden></p>
+    <p class="catalog-status" role="status"></p>
     <div class="catalog-columns" aria-hidden="true"><span>Proyecto</span><span>Contexto</span><span>Tipo de trabajo</span></div>
     <div class="work-list catalog-list">
       <a class="work-item catalog-item" data-project="bracket" data-category="diseno desarrollo" href="../projects/bracket.html">
