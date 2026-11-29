@@ -25,11 +25,11 @@ ROOT = Path.cwd()
 # Páginas que deben llevar noindex (patrones relativos a la raíz).
 NOINDEX = ["404.html"]
 if (ROOT / "dao").is_dir():
-    NOINDEX.append("dao/prototipos/*.html")
+    NOINDEX.extend(["dao/prototipos/*.html", "dao/lab/*.html"])  # temporales: nunca indexables
     if not DAO_INDEXABLE:
         NOINDEX.append("dao/index.html")
 # Páginas exentas de los requisitos de metadatos completos (técnicas o temporales).
-METADATA_EXEMPT = ["404.html", "dao/prototipos/*.html"]
+METADATA_EXEMPT = ["404.html", "dao/prototipos/*.html", "dao/lab/*.html"]
 IGNORED_DIRS = {".git", ".github", "node_modules"}
 TITLE_LEN = (15, 70)
 DESC_LEN = (70, 185)
