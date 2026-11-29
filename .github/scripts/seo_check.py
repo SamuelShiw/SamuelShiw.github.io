@@ -80,6 +80,7 @@ class Page(HTMLParser):
         self.imgs_without_alt = 0
         self.jsonld: list[str] = []
         self._in_title = self._in_ld = False
+        self._svg_depth = 0  # <title> dentro de <svg> es accesibilidad del gráfico, no el título del documento
         self._buf = ""
 
     def handle_starttag(self, tag, attrs):
@@ -88,7 +89,9 @@ class Page(HTMLParser):
             self.lang = a.get("lang")
         if a.get("id"):
             self.ids.append(a["id"])
-        if tag == "title":
+        if tag == "svg":
+            self._svg_depth += 1
+        if tag == "title" and not self._svg_depth:
             self._in_title = True
         if tag == "h1":
             self.h1 += 1
@@ -107,6 +110,8 @@ class Page(HTMLParser):
             self._in_ld, self._buf = True, ""
 
     def handle_endtag(self, tag):
+        if tag == "svg" and self._svg_depth:
+            self._svg_depth -= 1
         if tag == "title":
             self._in_title = False
         if tag == "script" and self._in_ld:
