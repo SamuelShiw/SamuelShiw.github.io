@@ -38,12 +38,25 @@ No se publican testimonios, métricas, cifras de impacto o estados de producció
 
 ## Comprobaciones
 
-La acción `JMael Creative Portfolio Checks` valida:
+La acción `SEO checks` valida metadatos, enlaces, JSON-LD, sitemap y política de indexación. La acción `JMael Creative Portfolio Checks` valida:
 1. Sintaxis de `creative-portfolio.js` con `node --check`.
 2. Existencia de archivos y referencias enlazadas.
 3. IDs/anchors, recursos, el archivo CNAME y reglas básicas de accesibilidad/semántica.
 
 También se debe comprobar visualmente en pantallas de escritorio y móvil. Una acción correcta no sustituye esa revisión.
+
+## SEO e indexación
+
+Todas las páginas públicas están orientadas a búsquedas profesionales (desarrollador de software, portafolio, nombre propio).
+
+- **Metadatos:** cada página tiene `title` y `description` propios, `canonical` absoluto, Open Graph y `twitter:card` (`summary_large_image`) con `assets/og/jmael-og.jpg` (1200×630).
+- **Datos estructurados (JSON-LD):** `WebSite` (`https://jmael.me/#website`, nombre de sitio "JMael"), `Person` (`https://jmael.me/#person`), `ProfilePage` en `/sobre-mi/`, `BreadcrumbList` en las páginas internas y `SoftwareSourceCode` solo para los proyectos con repositorio público. Solo hechos visibles en el sitio: sin reseñas, empleadores ni fechas inventadas.
+- **Favicon:** `favicon.ico` e `icon-192.png`. Google Search no admite SVG como favicon y usa uno por dominio.
+- **`robots.txt`:** permite todo. Para excluir una página se usa `noindex`, nunca `Disallow` (Google debe poder leer la directiva).
+- **`sitemap.xml`:** solo URLs canónicas indexables, sin `changefreq`/`priority`. `lastmod` solo con la fecha real de despliegue de una página modificada.
+- **`404.html`:** página propia, independiente del JS compartido, con `noindex`.
+- **CI:** `.github/workflows/seo-checks.yml` ejecuta `.github/scripts/seo_check.py` (solo biblioteca estándar).
+- **DAO** (marca comercial) está en desarrollo fuera de esta rama, con `noindex`, y su destino previsto es un subdominio propio.
 
 ## Desarrollo local
 
