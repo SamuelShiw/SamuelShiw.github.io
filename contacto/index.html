@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <style>@view-transition { navigation: auto; }</style>
+  <!-- Mejora progresiva sin desplazamiento (CLS): con JS, .inquiry-form se pinta desde el inicio. -->
+  <script>document.documentElement.classList.add("js")</script>
+  <style>html:not(.js) .inquiry-form { display: none; }</style>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#191919">
   <title>Contacto | J. Samuel, desarrollador de software · JMael</title>
@@ -94,7 +97,7 @@
       <img src="../assets/j-samuel-retrato-editorial.webp" alt="Retrato editorial de Samuel" width="1448" height="1086" fetchpriority="high">
     </div>
     <div class="inquiry-layout">
-      <form class="inquiry-form" aria-label="Datos de tu proyecto" hidden>
+      <form class="inquiry-form" aria-label="Datos de tu proyecto">
         <label class="inquiry-field" for="inquiry-name"><span>¿Cómo te llamas?</span><input type="text" id="inquiry-name" name="nombre" autocomplete="name" maxlength="100" placeholder="Tu nombre" required></label>
         <label class="inquiry-field" for="inquiry-email"><span>¿Cuál es tu correo?</span><input type="email" id="inquiry-email" name="correo" autocomplete="email" maxlength="150" placeholder="nombre@ejemplo.com" required></label>
         <label class="inquiry-field" for="inquiry-org"><span>¿Para quién es el proyecto? <small>Opcional</small></span><input type="text" id="inquiry-org" name="organizacion" autocomplete="organization" maxlength="100" placeholder="Empresa o negocio"></label>
