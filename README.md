@@ -56,7 +56,7 @@ Todas las páginas públicas están orientadas a búsquedas profesionales (desar
 - **`sitemap.xml`:** solo URLs canónicas indexables, sin `changefreq`/`priority`. `lastmod` solo con la fecha real de despliegue de una página modificada.
 - **`404.html`:** página propia, independiente del JS compartido, con `noindex`.
 - **CI:** `.github/workflows/seo-checks.yml` ejecuta `.github/scripts/seo_check.py` (solo biblioteca estándar).
-- **DAO** (marca comercial) está en desarrollo fuera de esta rama, con `noindex`, y su destino previsto es un subdominio propio.
+- **DAO** (marca comercial) se publicará en `https://jmael.me/dao/`, dentro de este mismo repositorio, con `noindex` hasta su lanzamiento comercial.
 
 ## Desarrollo local
 

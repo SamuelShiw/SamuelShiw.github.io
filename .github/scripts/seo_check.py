@@ -19,8 +19,7 @@ from urllib.parse import urlparse, unquote
 # Política
 # ---------------------------------------------------------------------------
 BASE = "https://jmael.me/"
-# Cambiar a True SOLO el día del lanzamiento aprobado de DAO en este repositorio.
-# (Si DAO se publica en dao.jmael.me desde otro repositorio, este bloque no aplica.)
+# DAO vive en https://jmael.me/dao/. Cambiar a True SOLO el día de su lanzamiento aprobado.
 DAO_INDEXABLE = False
 ROOT = Path.cwd()
 # Páginas que deben llevar noindex (patrones relativos a la raíz).
