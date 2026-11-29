@@ -26,6 +26,53 @@
   <link rel="stylesheet" href="../creative-portfolio.css?v=20261127y">
   <script src="../assets/lenis-1.3.29.min.js" defer></script>
   <script src="../creative-portfolio.js?v=20261127y" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://jmael.me/#person",
+      "name": "Jose Samuel Quispe Mamani",
+      "url": "https://jmael.me/"
+    },
+    {
+      "@type": "ContactPage",
+      "@id": "https://jmael.me/contacto/#webpage",
+      "url": "https://jmael.me/contacto/",
+      "name": "Contacto con J. Samuel",
+      "inLanguage": "es-PE",
+      "isPartOf": {
+        "@id": "https://jmael.me/#website"
+      },
+      "about": {
+        "@id": "https://jmael.me/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://jmael.me/contacto/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://jmael.me/contacto/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://jmael.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contacto",
+          "item": "https://jmael.me/contacto/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body class="contact-page">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>

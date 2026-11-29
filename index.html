@@ -30,17 +30,84 @@
   <script src="assets/lenis-1.3.29.min.js" defer></script>
   <script src="creative-portfolio.js?v=20261127y" defer></script>
   <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"Person",
-    "name":"Jose Samuel Quispe Mamani",
-    "alternateName":"J. Samuel",
-    "url":"https://jmael.me/",
-    "jobTitle":"Diseñador y desarrollador freelance",
-    "description":"Estudiante de Ingeniería de Software con IA y desarrollador de productos de software.",
-    "homeLocation":{"@type":"Place","name":"Puno, Perú"},
-    "sameAs":["https://github.com/SamuelShiw","https://www.linkedin.com/in/j-samuell/"]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://jmael.me/#website",
+      "url": "https://jmael.me/",
+      "name": "JMael",
+      "alternateName": "jmael.me",
+      "inLanguage": "es-PE",
+      "publisher": {
+        "@id": "https://jmael.me/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://jmael.me/#person",
+      "name": "Jose Samuel Quispe Mamani",
+      "alternateName": "J. Samuel",
+      "url": "https://jmael.me/",
+      "image": "https://jmael.me/assets/j-samuel-portrait-lossless.webp",
+      "jobTitle": "Desarrollador de software full stack",
+      "description": "Desarrollador de software full stack en Puno, Perú, y estudiante de Ingeniería de Software con IA en SENATI.",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Puno, Perú",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Puno",
+          "addressRegion": "Puno",
+          "addressCountry": "PE"
+        }
+      },
+      "affiliation": {
+        "@type": "EducationalOrganization",
+        "name": "SENATI",
+        "url": "https://www.senati.edu.pe/"
+      },
+      "knowsAbout": [
+        "Desarrollo de software",
+        "Aplicaciones web",
+        "Sistemas de gestión",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Java",
+        "Android",
+        "SQLite",
+        "Firebase"
+      ],
+      "sameAs": [
+        "https://github.com/SamuelShiw",
+        "https://www.linkedin.com/in/j-samuell/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jmael.me/#webpage",
+      "url": "https://jmael.me/",
+      "name": "J. Samuel | Desarrollador de software y aplicaciones web en Perú",
+      "inLanguage": "es-PE",
+      "isPartOf": {
+        "@id": "https://jmael.me/#website"
+      },
+      "about": {
+        "@id": "https://jmael.me/#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://jmael.me/assets/j-samuel-portrait-lossless.webp"
+      }
+    }
+  ]
+}
   </script>
 </head>
 <body>
