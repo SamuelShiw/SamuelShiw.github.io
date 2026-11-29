@@ -3,15 +3,79 @@
 <head>
   <meta charset="utf-8">
   <style>@view-transition { navigation: auto; }</style>
+  <!-- Mejora progresiva sin desplazamiento (CLS): con JS, .inquiry-form se pinta desde el inicio. -->
+  <script>document.documentElement.classList.add("js")</script>
+  <style>html:not(.js) .inquiry-form { display: none; }</style>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#191919">
-  <title>Contacto · JMael</title>
-  <meta name="description" content="Cuéntale a J. Samuel qué quieres diseñar, construir o mejorar. Contacto por WhatsApp, correo o teléfono.">
+  <title>Contacto | J. Samuel, desarrollador de software · JMael</title>
+  <meta name="description" content="Escribe a J. Samuel por WhatsApp, correo o teléfono para conversar sobre una oportunidad laboral o un proyecto de software.">
   <link rel="canonical" href="https://jmael.me/contacto/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/jmael-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JMael">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Contacto con J. Samuel">
+  <meta property="og:description" content="Escribe a J. Samuel por WhatsApp, correo o teléfono para conversar sobre una oportunidad laboral o un proyecto de software.">
+  <meta property="og:url" content="https://jmael.me/contacto/">
+  <meta property="og:image" content="https://jmael.me/assets/og/jmael-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="J. Samuel, desarrollador de software y aplicaciones web en Puno, Perú.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../assets/lenis-1.3.29.css">
   <link rel="stylesheet" href="../creative-portfolio.css?v=20261127y">
   <script src="../assets/lenis-1.3.29.min.js" defer></script>
   <script src="../creative-portfolio.js?v=20261127y" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://jmael.me/#person",
+      "name": "Jose Samuel Quispe Mamani",
+      "url": "https://jmael.me/"
+    },
+    {
+      "@type": "ContactPage",
+      "@id": "https://jmael.me/contacto/#webpage",
+      "url": "https://jmael.me/contacto/",
+      "name": "Contacto con J. Samuel",
+      "inLanguage": "es-PE",
+      "isPartOf": {
+        "@id": "https://jmael.me/#website"
+      },
+      "about": {
+        "@id": "https://jmael.me/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://jmael.me/contacto/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://jmael.me/contacto/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://jmael.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contacto",
+          "item": "https://jmael.me/contacto/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body class="contact-page">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -33,7 +97,7 @@
       <img src="../assets/j-samuel-retrato-editorial.webp" alt="Retrato editorial de Samuel" width="1448" height="1086" fetchpriority="high">
     </div>
     <div class="inquiry-layout">
-      <form class="inquiry-form" aria-label="Datos de tu proyecto" hidden>
+      <form class="inquiry-form" aria-label="Datos de tu proyecto">
         <label class="inquiry-field" for="inquiry-name"><span>¿Cómo te llamas?</span><input type="text" id="inquiry-name" name="nombre" autocomplete="name" maxlength="100" placeholder="Tu nombre" required></label>
         <label class="inquiry-field" for="inquiry-email"><span>¿Cuál es tu correo?</span><input type="email" id="inquiry-email" name="correo" autocomplete="email" maxlength="150" placeholder="nombre@ejemplo.com" required></label>
         <label class="inquiry-field" for="inquiry-org"><span>¿Para quién es el proyecto? <small>Opcional</small></span><input type="text" id="inquiry-org" name="organizacion" autocomplete="organization" maxlength="100" placeholder="Empresa o negocio"></label>
