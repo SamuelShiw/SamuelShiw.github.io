@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+# No bloquear /dao/ aquí: su directiva noindex debe poder leerse.
 Sitemap: https://jmael.me/sitemap.xml

@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Solo URLs canónicas, públicas e indexables (HTTP 200, sin noindex).
+  Excluidas a propósito: /dao/ (noindex mientras está en desarrollo; ver README),
+  /dao/prototipos/ (temporal), /projects/proyecto1.html (placeholder, noindex) y /404.html.
+  lastmod se omite: Google solo lo usa si es exacto y verificable. Añadirlo al publicar
+  con la fecha real del despliegue de cada página modificada.
+-->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jmael.me/</loc><lastmod>2026-11-10</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://jmael.me/</loc></url>
+  <url><loc>https://jmael.me/proyectos/</loc></url>
   <url><loc>https://jmael.me/projects/bracket.html</loc></url>
   <url><loc>https://jmael.me/projects/ecoregistro.html</loc></url>
   <url><loc>https://jmael.me/projects/jmael.html</loc></url>
-  <url><loc>https://jmael.me/proyectos/</loc></url>
   <url><loc>https://jmael.me/sobre-mi/</loc></url>
   <url><loc>https://jmael.me/contacto/</loc></url>
 </urlset>
