@@ -56,7 +56,16 @@ Todas las páginas públicas están orientadas a búsquedas profesionales (desar
 - **`sitemap.xml`:** solo URLs canónicas indexables, sin `changefreq`/`priority`. `lastmod` solo con la fecha real de despliegue de una página modificada.
 - **`404.html`:** página propia, independiente del JS compartido, con `noindex`.
 - **CI:** `.github/workflows/seo-checks.yml` ejecuta `.github/scripts/seo_check.py` (solo biblioteca estándar).
-- **DAO** (marca comercial) se publicará en `https://jmael.me/dao/`, dentro de este mismo repositorio, con `noindex` hasta su lanzamiento comercial.
+- **DAO** (marca comercial, `https://jmael.me/dao/`): mismo repositorio y despliegue, con `noindex, nofollow` y fuera del sitemap hasta su lanzamiento comercial. Grafo JSON-LD propio: `Organization` (`https://jmael.me/dao/#organization`) y tres `Service`; su único vínculo con JMael es `founder` → `#person`. No usa `LocalBusiness` porque Google exige una dirección física y DAO no la tiene. No se publican dirección, coordenadas, horarios no confirmados, reseñas, precios ni BRACKET como caso comercial. `sameAs` apunta al Perfil de Negocio de Google (CID `1857158298769556508`). Limitación aceptada: Google muestra un nombre de sitio y un favicon por dominio, así que `/dao/` aparecerá como "JMael".
+
+### Lanzamiento de DAO (solo con aprobación explícita)
+
+1. En `dao/index.html`, sustituir `<meta name="robots" content="noindex, nofollow">` por `<meta name="robots" content="index, follow">`.
+2. En `.github/scripts/seo_check.py`, poner `DAO_INDEXABLE = True`.
+3. Añadir `<url><loc>https://jmael.me/dao/</loc></url>` a `sitemap.xml`.
+4. Fusionar en `main` con los CI en verde y verificar en producción: `https://jmael.me/dao/` responde 200, el `canonical` es `https://jmael.me/dao/` y no hay `noindex`.
+5. Search Console: inspeccionar `https://jmael.me/dao/`, solicitar indexación y reenviar `sitemap.xml`.
+6. Perfil de Negocio de Google: cambiar el sitio web a `https://jmael.me/dao/`.
 
 ## Desarrollo local
 
