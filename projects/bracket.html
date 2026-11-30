@@ -80,7 +80,7 @@
 }
   </script>
   <link rel="stylesheet" href="../assets/casos/casos.css">
-  <link rel="stylesheet" href="../assets/casos/bracket.css">
+  <link rel="stylesheet" href="../assets/casos/bracket.css?v=20261130">
   <script src="../js/bracket-galeria.js" defer></script>
 </head>
 <body class="case-page">
@@ -97,193 +97,136 @@
     </div>
   </header>
   <main id="contenido">
-    <section class="shell case-header" aria-labelledby="case-title">
+    <section class="shell case-header bracket-intro" aria-labelledby="case-title">
       <a class="case-back" href="../proyectos/"><span aria-hidden="true">←</span> Proyectos</a>
       <h1 id="case-title">BRACKET</h1>
       <p class="case-subtitle">Sistema web para la operación de una clínica odontológica.</p>
-      <p class="case-study-notice">Sistema implementado en contexto clínico · Capturas con datos sintéticos</p>
+      <p class="bracket-intro-summary">Desarrollé BRACKET durante mis prácticas preprofesionales para conectar recepción, consultorio y Caja en un solo flujo, desde la cita hasta el cobro.</p>
       <dl class="case-facts">
-        <div><dt>Rol</dt><dd>Desarrollador Full Stack · Desarrollo individual</dd></div>
-        <div><dt>Contexto</dt><dd>Prácticas preprofesionales</dd></div>
-        <div><dt>Tecnologías</dt><dd>React, TypeScript, Node.js, PostgreSQL</dd></div>
+        <div><dt>Autoría</dt><dd>Desarrollo individual</dd></div>
+        <div><dt>Rol</dt><dd>Desarrollador Full Stack</dd></div>
+        <div><dt>Responsabilidad</dt><dd>Desarrollo integral del producto</dd></div>
       </dl>
-    </section>
-    <div class="shell case-media case-study-media bracket-hero" id="bracket-portada">
+      <p class="case-study-notice">Capturas del software con datos sintéticos. Selecciona una imagen para ampliarla.</p>
+      <a class="bracket-capture" href="../assets/casos/bracket/agenda.webp" data-bracket-capture="Agenda diaria de BRACKET" aria-label="Ampliar captura: Agenda diaria de BRACKET">
         <figure>
-          <a class="bracket-capture" href="../assets/casos/bracket/agenda.webp" data-bracket-capture="Agenda diaria de BRACKET" aria-label="Ampliar captura: Agenda diaria de BRACKET">
-            <img src="../assets/casos/bracket/agenda.webp" width="1440" height="900" alt="Agenda por sillón con el horario y los estados de una cita seleccionada." fetchpriority="high" decoding="async">
-            <span class="bracket-capture-action">Ampliar captura <span aria-hidden="true">↗</span></span>
-          </a>
-          <figcaption>Agenda por sillón con el horario y los estados de una cita seleccionada.</figcaption>
+          <img src="../assets/casos/bracket/agenda.webp" width="1440" height="900" alt="Agenda por sillón con el horario y los estados de una cita seleccionada." fetchpriority="high" decoding="async">
+          <figcaption><span>Agenda diaria por sillón</span><span class="bracket-capture-action" aria-hidden="true">Ampliar ↗</span></figcaption>
         </figure>
-    </div>
-    <section class="shell case-story case-chapter" aria-labelledby="bracket-problema">
-      <h2 id="bracket-problema">El problema</h2>
-      <div>
-        <p>Recepción necesita saber qué atención viene y a quién derivarla. Consultorio necesita revisar el historial y registrar lo que hace. Caja necesita distinguir una atención cerrada de un cargo o un pago. El reto fue que los tres equipos pudieran trabajar sobre el mismo recorrido del paciente.</p>
-      </div>
+      </a>
     </section>
-    <section class="shell case-story case-chapter" aria-labelledby="bracket-solucion">
-      <h2 id="bracket-solucion">La solución</h2>
-      <div>
-        <p>BRACKET conecta agenda, ficha y mesa clínica con los flujos administrativos de la clínica. El acceso por rol adapta las acciones disponibles a recepción, consultorio y administración. La agenda aporta el punto de partida y la ficha conserva el contexto de cada atención.</p>
-      </div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="bracket-producto">
-      <h2 id="bracket-producto">El producto</h2>
-      <div>
-        <p>Desde una cita, el equipo puede consultar el resumen del paciente y abrir una atención. El trabajo clínico pasa por diagnóstico y tratamiento, y la operación continúa en caja, inventario o reportes según la tarea.</p>
-      </div>
-    </section>
-    <div class="bracket-gallery">
-      <section class="shell case-story case-chapter" aria-labelledby="bracket-agenda">
-        <header>
-          <h2 id="bracket-agenda">Agenda</h2>
-          <p>Organicé la agenda por sillón para que recepción pueda ubicar citas, revisar su estado y gestionar cambios sin perder el contexto del turno.</p>
-        </header>
-        <div>
-          <p><a class="inline-link" href="#bracket-portada">Ver la agenda de escritorio</a></p>
-        </div>
-      </section>
-      <section class="shell case-story case-chapter" aria-labelledby="bracket-pacientes">
-        <header>
-          <h2 id="bracket-pacientes">Gestión de pacientes</h2>
-          <p>Centralicé el expediente, las citas y el plan de tratamiento en una ficha para que cada rol encuentre la información que necesita antes de atender.</p>
-        </header>
-        <div>
+
+    <section class="shell bracket-chapter" aria-labelledby="bracket-pacientes">
+      <header class="bracket-chapter-heading">
+        <h2 id="bracket-pacientes">Gestión del paciente</h2>
+        <p>Centralicé el expediente, las citas y el plan de tratamiento en una ficha que el equipo puede consultar antes de atender.</p>
+      </header>
+      <a class="bracket-capture" href="../assets/casos/bracket/pacientes.webp" data-bracket-capture="Ficha del paciente" aria-label="Ampliar captura: Ficha del paciente">
         <figure>
-          <a class="bracket-capture" href="../assets/casos/bracket/pacientes.webp" data-bracket-capture="Ficha del paciente" aria-label="Ampliar captura: Ficha del paciente">
-            <img src="../assets/casos/bracket/pacientes.webp" width="1440" height="900" alt="Resumen del expediente, última atención, citas y plan de tratamiento." loading="lazy" decoding="async">
-            <span class="bracket-capture-action">Ampliar captura <span aria-hidden="true">↗</span></span>
-          </a>
-          <figcaption>Resumen del expediente, última atención, citas y plan de tratamiento.</figcaption>
+          <img src="../assets/casos/bracket/pacientes.webp" width="1440" height="900" alt="Resumen del expediente, última atención, citas y plan de tratamiento." loading="lazy" decoding="async">
+          <figcaption><span>Ficha integral del paciente</span><span class="bracket-capture-action" aria-hidden="true">Ampliar ↗</span></figcaption>
         </figure>
-        </div>
-      </section>
-      <section class="shell case-story case-chapter" aria-labelledby="bracket-clinica">
-        <header>
-          <h2 id="bracket-clinica">Atención clínica</h2>
-          <p>Diseñé una mesa dedicada al diagnóstico, el tratamiento y el cierre. Al finalizar la atención, el sistema muestra las acciones que corresponden a recepción y Caja.</p>
-        </header>
-        <div>
+      </a>
+    </section>
+
+    <section class="shell bracket-chapter" aria-labelledby="bracket-clinica">
+      <header class="bracket-chapter-heading">
+        <h2 id="bracket-clinica">Flujo de atención clínica</h2>
+        <p>El registro empieza en el odontograma. Los hallazgos por pieza pasan de borrador a confirmación y orientan el trabajo en la mesa de tratamiento.</p>
+      </header>
+      <a class="bracket-capture" href="../assets/casos/bracket/odontograma.webp" data-bracket-capture="Odontograma interactivo" aria-label="Ampliar captura: Odontograma interactivo">
         <figure>
-          <a class="bracket-capture" href="../assets/casos/bracket/atencion.webp" data-bracket-capture="Mesa clínica" aria-label="Ampliar captura: Mesa clínica">
-            <img src="../assets/casos/bracket/atencion.webp" width="1440" height="900" alt="Espacio de tratamiento con el plan, la selección de piezas y accesos a recetas, evidencias y notas." loading="lazy" decoding="async">
-            <span class="bracket-capture-action">Ampliar captura <span aria-hidden="true">↗</span></span>
-          </a>
-          <figcaption>Espacio de tratamiento con el plan, la selección de piezas y accesos a recetas, evidencias y notas.</figcaption>
+          <img src="../assets/casos/bracket/odontograma.webp" width="1440" height="900" alt="Borrador del odontograma con una pieza seleccionada y sus opciones de registro." loading="lazy" decoding="async">
+          <figcaption><span>Odontograma · Borrador por pieza</span><span class="bracket-capture-action" aria-hidden="true">Ampliar ↗</span></figcaption>
         </figure>
+      </a>
+      <a class="bracket-capture" href="../assets/casos/bracket/atencion.webp" data-bracket-capture="Mesa clínica" aria-label="Ampliar captura: Mesa clínica">
         <figure>
-          <a class="bracket-capture" href="../assets/casos/bracket/cierre.webp" data-bracket-capture="Cierre de atención" aria-label="Ampliar captura: Cierre de atención">
+          <img src="../assets/casos/bracket/atencion.webp" width="1440" height="900" alt="Espacio de tratamiento con el plan, la selección de piezas y accesos a recetas, evidencias y notas." loading="lazy" decoding="async">
+          <figcaption><span>Mesa clínica · Plan de tratamiento</span><span class="bracket-capture-action" aria-hidden="true">Ampliar ↗</span></figcaption>
+        </figure>
+      </a>
+      <div class="bracket-confirmation">
+        <p>Al cerrar la atención, BRACKET avisa a recepción para que revise el procedimiento o continúe al cobro.</p>
+        <a class="bracket-capture" href="../assets/casos/bracket/cierre.webp" data-bracket-capture="Cierre de atención" aria-label="Ampliar captura: Cierre de atención">
+          <figure id="bracket-cierre">
             <img src="../assets/casos/bracket/cierre.webp" width="1440" height="900" alt="Confirmación del cierre con el aviso a recepción para revisar o cobrar el procedimiento." loading="lazy" decoding="async">
-            <span class="bracket-capture-action">Ampliar captura <span aria-hidden="true">↗</span></span>
-          </a>
-          <figcaption>Confirmación del cierre con el aviso a recepción para revisar o cobrar el procedimiento.</figcaption>
-        </figure>
-        </div>
-      </section>
-      <section class="shell case-story case-chapter" aria-labelledby="bracket-odontograma">
-        <header>
-          <h2 id="bracket-odontograma">Odontograma</h2>
-          <p>Implementé el registro por pieza dental y separé el borrador del registro confirmado para que el equipo pueda revisar los cambios antes de confirmarlos.</p>
-        </header>
-        <div>
-        <figure>
-          <a class="bracket-capture" href="../assets/casos/bracket/odontograma.webp" data-bracket-capture="Odontograma interactivo" aria-label="Ampliar captura: Odontograma interactivo">
-            <img src="../assets/casos/bracket/odontograma.webp" width="1440" height="900" alt="Borrador del odontograma con una pieza seleccionada y sus opciones de registro." loading="lazy" decoding="async">
-            <span class="bracket-capture-action">Ampliar captura <span aria-hidden="true">↗</span></span>
-          </a>
-          <figcaption>Borrador del odontograma con una pieza seleccionada y sus opciones de registro.</figcaption>
-        </figure>
-        </div>
-      </section>
-      <section class="shell case-story case-chapter" aria-labelledby="bracket-caja">
-        <header>
-          <h2 id="bracket-caja">Caja y finanzas</h2>
-          <p>Separé los cargos de los pagos para saber qué se aplicó a cada atención y qué deuda queda por cobrar. La captura corresponde a un registro de prueba.</p>
-        </header>
-        <div>
-        <figure>
-          <a class="bracket-capture" href="../assets/casos/bracket/caja.webp" data-bracket-capture="Cobro registrado" aria-label="Ampliar captura: Cobro registrado">
+            <figcaption><span>Confirmación de cierre</span><span class="bracket-capture-action" aria-hidden="true">Ampliar ↗</span></figcaption>
+          </figure>
+        </a>
+      </div>
+    </section>
+
+    <section class="shell bracket-chapter" aria-labelledby="bracket-administracion">
+      <header class="bracket-chapter-heading">
+        <h2 id="bracket-administracion">Gestión administrativa</h2>
+        <p>Caja distingue cargos, pagos y deuda pendiente. Inventario reúne existencias y movimientos, y los reportes permiten pasar de los totales al detalle de las citas.</p>
+      </header>
+      <div class="bracket-admin-pair">
+        <a class="bracket-capture" href="../assets/casos/bracket/caja.webp" data-bracket-capture="Cobro registrado" aria-label="Ampliar captura: Cobro registrado">
+          <figure id="bracket-pago">
             <img src="../assets/casos/bracket/caja.webp" width="1440" height="900" alt="Confirmación de un pago sintético aplicado a un cargo, con deuda restante y saldo." loading="lazy" decoding="async">
-            <span class="bracket-capture-action">Ampliar captura <span aria-hidden="true">↗</span></span>
-          </a>
-          <figcaption>Confirmación de un pago sintético aplicado a un cargo, con deuda restante y saldo.</figcaption>
-        </figure>
-        </div>
-      </section>
-      <section class="shell case-story case-chapter" aria-labelledby="bracket-inventario">
-        <header>
-          <h2 id="bracket-inventario">Inventario</h2>
-          <p>Reuní los materiales, ubicaciones y estados de stock para identificar faltantes y consultar movimientos desde el mismo catálogo.</p>
-        </header>
-        <div>
-        <figure>
-          <a class="bracket-capture" href="../assets/casos/bracket/inventario.webp" data-bracket-capture="Control de inventario" aria-label="Ampliar captura: Control de inventario">
+            <figcaption><span>Confirmación de pago sintético</span><span class="bracket-capture-action" aria-hidden="true">Ampliar ↗</span></figcaption>
+          </figure>
+        </a>
+        <a class="bracket-capture" href="../assets/casos/bracket/inventario.webp" data-bracket-capture="Control de inventario" aria-label="Ampliar captura: Control de inventario">
+          <figure>
             <img src="../assets/casos/bracket/inventario.webp" width="1440" height="900" alt="Catálogo de materiales con estados de stock y detalle de existencias." loading="lazy" decoding="async">
-            <span class="bracket-capture-action">Ampliar captura <span aria-hidden="true">↗</span></span>
-          </a>
-          <figcaption>Catálogo de materiales con estados de stock y detalle de existencias.</figcaption>
-        </figure>
-        </div>
-      </section>
-      <section class="shell case-story case-chapter" aria-labelledby="bracket-reportes">
-        <header>
-          <h2 id="bracket-reportes">Reportes</h2>
-          <p>Agrupé la información de agenda por periodo y estado para consultar el volumen de citas y abrir el detalle que explica cada total.</p>
-        </header>
-        <div>
+            <figcaption><span>Inventario · Existencias por material</span><span class="bracket-capture-action" aria-hidden="true">Ampliar ↗</span></figcaption>
+          </figure>
+        </a>
+      </div>
+      <a class="bracket-capture" href="../assets/casos/bracket/reportes.webp" data-bracket-capture="Reportes de agenda" aria-label="Ampliar captura: Reportes de agenda">
         <figure>
-          <a class="bracket-capture" href="../assets/casos/bracket/reportes.webp" data-bracket-capture="Reportes de agenda" aria-label="Ampliar captura: Reportes de agenda">
-            <img src="../assets/casos/bracket/reportes.webp" width="1440" height="900" alt="Resumen del periodo, distribución por estado y detalle de citas." loading="lazy" decoding="async">
-            <span class="bracket-capture-action">Ampliar captura <span aria-hidden="true">↗</span></span>
-          </a>
-          <figcaption>Resumen del periodo, distribución por estado y detalle de citas.</figcaption>
+          <img src="../assets/casos/bracket/reportes.webp" width="1440" height="900" alt="Resumen del periodo, distribución por estado y detalle de citas." loading="lazy" decoding="async">
+          <figcaption><span>Reportes · Citas por periodo y estado</span><span class="bracket-capture-action" aria-hidden="true">Ampliar ↗</span></figcaption>
         </figure>
-        </div>
-      </section>
-      <section class="shell case-story case-chapter" aria-labelledby="bracket-dispositivos">
-        <header>
-          <h2 id="bracket-dispositivos">Experiencia multidispositivo</h2>
-          <p>La agenda mantiene el contexto por sillón en tablet. En móvil, el directorio adapta la búsqueda y la lista al ancho disponible. Las vistas se capturaron con tamaños emulados.</p>
-        </header>
-        <div>
-        <figure>
-          <a class="bracket-capture" href="../assets/casos/bracket/tablet.webp" data-bracket-capture="Agenda en tablet" aria-label="Ampliar captura: Agenda en tablet">
+      </a>
+    </section>
+
+    <section class="shell bracket-chapter" aria-labelledby="bracket-dispositivos">
+      <header class="bracket-chapter-heading">
+        <h2 id="bracket-dispositivos">Experiencia multidispositivo</h2>
+        <p>La agenda conserva los sillones en paralelo en tablet. En móvil, el directorio adapta la búsqueda y los resultados al espacio disponible. Ambos tamaños se emularon para las capturas.</p>
+      </header>
+      <div class="bracket-devices">
+        <a class="bracket-capture" href="../assets/casos/bracket/tablet.webp" data-bracket-capture="Agenda en tablet" aria-label="Ampliar captura: Agenda en tablet">
+          <figure>
             <img src="../assets/casos/bracket/tablet.webp" width="1024" height="768" alt="Agenda en un viewport de tablet horizontal, con sillones en paralelo y panel de detalle." loading="lazy" decoding="async">
-            <span class="bracket-capture-action">Ampliar captura <span aria-hidden="true">↗</span></span>
-          </a>
-          <figcaption>Agenda en un viewport de tablet horizontal, con sillones en paralelo y panel de detalle.</figcaption>
-        </figure>
-        <figure class="bracket-mobile">
-          <a class="bracket-capture" href="../assets/casos/bracket/movil.webp" data-bracket-capture="Directorio de pacientes en móvil" aria-label="Ampliar captura: Directorio de pacientes en móvil">
+            <figcaption><span>Tablet · Agenda por sillón</span><span class="bracket-capture-action" aria-hidden="true">Ampliar ↗</span></figcaption>
+          </figure>
+        </a>
+        <a class="bracket-capture" href="../assets/casos/bracket/movil.webp" data-bracket-capture="Directorio de pacientes en móvil" aria-label="Ampliar captura: Directorio de pacientes en móvil">
+          <figure>
             <img src="../assets/casos/bracket/movil.webp" width="390" height="844" alt="Búsqueda de pacientes en formato de lista vertical, con los identificadores ocultos." loading="lazy" decoding="async">
-            <span class="bracket-capture-action">Ampliar captura <span aria-hidden="true">↗</span></span>
-          </a>
-          <figcaption>Búsqueda de pacientes en formato de lista vertical, con los identificadores ocultos.</figcaption>
-        </figure>
+            <figcaption><span>Móvil · Directorio de pacientes</span><span class="bracket-capture-action" aria-hidden="true">Ampliar ↗</span></figcaption>
+          </figure>
+        </a>
+      </div>
+    </section>
+
+    <section class="shell bracket-chapter" aria-labelledby="bracket-ingenieria">
+      <header class="bracket-chapter-heading">
+        <h2 id="bracket-ingenieria">Ingeniería del producto</h2>
+        <p>Levanté requerimientos con el equipo de la clínica y asumí las decisiones de arquitectura, el diseño por rol y la implementación. Usé herramientas de programación asistida por IA como apoyo.</p>
+      </header>
+      <div class="bracket-engineering">
+        <div>
+          <h3>Arquitectura y tecnologías</h3>
+          <p>React y TypeScript en la interfaz. Node.js, Express y Prisma en el backend modular. PostgreSQL para agenda, expediente, Caja y auditoría.</p>
         </div>
-      </section>
-    </div>
-    <section class="shell case-story case-chapter" aria-labelledby="bracket-arquitectura">
-      <h2 id="bracket-arquitectura">Arquitectura</h2>
-      <div>
-        <ol class="case-flow" aria-label="Recorrido de una operación"><li><strong>React + TypeScript</strong><span>Interfaz de trabajo por rol.</span></li><li><strong>Express + Prisma</strong><span>Autorización, contratos y reglas del dominio.</span></li><li><strong>PostgreSQL</strong><span>Registros clínicos, agenda, caja y auditoría.</span></li></ol><p>El backend mantiene los módulos en una aplicación. El odontograma separa borradores y confirmaciones. El modelo representa los procedimientos, cargos y pagos como registros distintos para poder rastrear cada operación.</p>
-      </div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="bracket-aporte">
-      <h2 id="bracket-aporte">Autoría y responsabilidad</h2>
-      <div>
-        <p><strong>Autoría:</strong> Desarrollo individual.</p>
-        <p><strong>Responsabilidad:</strong> Desarrollo integral del producto, según el alcance verificable de este proyecto.</p>
-        <p>Levanté requerimientos con el equipo de la clínica y diseñé la arquitectura modular, el modelo de datos y las interfaces por rol. Implementé los flujos entre recepción, agenda, expediente, mesa clínica y Caja, con sus reglas y controles de acceso. También asumí las pruebas funcionales, la preparación de materiales para el equipo y el despliegue y mantenimiento documentados.</p>
-        <p class="case-study-notice">Usé herramientas de programación asistida por IA como apoyo. Asumí la dirección técnica, las decisiones de ingeniería y la responsabilidad por el resultado.</p>
-      </div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="bracket-validacion">
-      <h2 id="bracket-validacion">Validación</h2>
-      <div>
-        <p>Validé el cierre de atención, la creación del cargo y el registro del pago con datos sintéticos y una base PostgreSQL desechable.</p><p><a class="inline-link" href="../contacto/">Conversar sobre el proyecto <span aria-hidden="true">↗</span></a></p>
+        <div>
+          <h3>Seguridad</h3>
+          <p>El backend aplica permisos por rol a las acciones clínicas y administrativas. La interfaz muestra las opciones correspondientes al rol.</p>
+        </div>
+        <div>
+          <h3>Reglas de negocio</h3>
+          <p>El odontograma distingue borradores y registros confirmados. Procedimientos, cargos y pagos se modelan como registros separados para rastrear cada operación.</p>
+        </div>
+        <div>
+          <h3>Pruebas funcionales</h3>
+          <p>Validé el <a href="#bracket-cierre">cierre de atención</a>, la creación del cargo y el <a href="#bracket-pago">registro del pago</a> en una instancia aislada con datos sintéticos.</p>
+        </div>
       </div>
     </section>
   </main>

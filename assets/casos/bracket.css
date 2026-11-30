@@ -1,26 +1,49 @@
-/* Galería BRACKET dentro de la retícula editorial del caso. */
-.bracket-gallery {
-  padding-bottom: clamp(2rem, 5vw, 5rem);
+/* BRACKET comparte la retícula y la tipografía del portafolio. */
+.bracket-intro,
+.bracket-chapter {
+  max-width: 78rem;
 }
-.bracket-gallery .case-chapter {
-  padding-block: clamp(1.5rem, 4vw, 3.5rem);
+.bracket-intro {
+  padding-bottom: clamp(1.75rem, 4vw, 3.5rem);
 }
-.bracket-gallery .case-chapter > div {
-  min-width: 0;
+.bracket-intro-summary {
+  max-width: 58ch;
+  margin-top: .8rem;
 }
-.bracket-gallery figure,
-.bracket-hero figure {
-  margin: 0;
+.bracket-intro .case-study-notice {
+  margin-block: 1.5rem .65rem;
+}
+.bracket-chapter {
+  --bracket-gap: clamp(1rem, 3vw, 2.25rem);
+  display: grid;
+  gap: var(--bracket-gap);
+  padding-block: clamp(1.75rem, 4vw, 3.5rem);
+  border-top: 1px solid var(--line);
+}
+.bracket-chapter-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: .7rem var(--bracket-gap);
+  align-items: start;
+}
+.bracket-chapter-heading h2 {
+  font: 500 clamp(1.8rem, 3.7vw, 3.65rem)/1 var(--display);
+  letter-spacing: -.062em;
+  overflow-wrap: anywhere;
+}
+.bracket-chapter-heading p,
+.bracket-confirmation p,
+.bracket-engineering p {
+  max-width: 58ch;
 }
 .bracket-capture {
   display: block;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
 }
-.bracket-capture-action {
-  display: inline-block;
-  margin-top: .45rem;
-  font-size: .85rem;
-  text-decoration: underline;
-  text-underline-offset: .2em;
+.bracket-capture figure {
+  margin: 0;
 }
 .bracket-capture img {
   display: block;
@@ -28,23 +51,78 @@
   height: auto;
   border: 1px solid var(--line);
 }
-.bracket-capture:hover img {
+.bracket-capture:is(:hover, :focus-visible) img {
   border-color: var(--ink);
 }
-.bracket-gallery .bracket-capture + figcaption,
-.bracket-hero .bracket-capture + figcaption {
-  margin-top: .65rem;
-}
-.bracket-gallery figcaption {
-  color: var(--muted);
+.bracket-capture figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .2rem .65rem;
+  margin-top: .5rem;
   font-size: .8rem;
+  line-height: 1.4;
+  color: var(--muted);
 }
-.bracket-gallery figure + figure {
-  margin-top: 1.25rem;
+.bracket-capture-action {
+  color: var(--ink);
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: .2em;
 }
-.bracket-gallery .bracket-mobile {
-  max-width: 24.375rem;
+.bracket-confirmation,
+.bracket-admin-pair,
+.bracket-devices,
+.bracket-engineering {
+  display: grid;
+  align-items: start;
+  gap: var(--bracket-gap);
 }
+.bracket-confirmation {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 31rem);
+  padding: clamp(.85rem, 2.5vw, 1.5rem);
+  background: var(--white);
+}
+.bracket-confirmation p {
+  align-self: center;
+}
+.bracket-admin-pair {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr);
+}
+.bracket-devices {
+  width: min(100%, 54rem);
+  justify-self: center;
+  grid-template-columns: minmax(0, 2.9fr) minmax(0, 1fr);
+  column-gap: clamp(.6rem, 2.5vw, 1.5rem);
+}
+.bracket-engineering {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.bracket-engineering > div {
+  border-top: 1px solid var(--line);
+  padding-top: .7rem;
+}
+.bracket-engineering h3 {
+  margin-bottom: .35rem;
+  font: 600 1rem/1.35 var(--display);
+}
+.bracket-engineering p {
+  font-size: .94rem;
+}
+@media (max-width: 760px) {
+  .bracket-chapter-heading,
+  .bracket-confirmation,
+  .bracket-admin-pair,
+  .bracket-engineering {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bracket-confirmation .bracket-capture,
+  .bracket-admin-pair .bracket-capture:first-child {
+    width: min(100%, 19rem);
+  }
+}
+
+
 .bracket-viewer {
   width: min(96vw, 92rem);
   max-width: none;
