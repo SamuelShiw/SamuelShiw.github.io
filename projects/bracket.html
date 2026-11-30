@@ -5,8 +5,8 @@
   <style>@view-transition { navigation: auto; }</style>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4f4f1">
-  <title>BRACKET: sistema web de gestión para una clínica odontológica | JMael</title>
-  <meta name="description" content="Caso de prácticas preprofesionales: sistema web que conecta recepción, consultorio y caja de una clínica odontológica, con acceso por roles. React, TypeScript, Node.js y PostgreSQL.">
+  <title>BRACKET: sistema web de gestión odontológica | JMael</title>
+  <meta name="description" content="Desarrollo individual de un sistema clínico que conecta agenda, expediente y Caja. Arquitectura modular con React, Express y PostgreSQL.">
   <link rel="canonical" href="https://jmael.me/projects/bracket.html">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/assets/jmael-icon.svg" type="image/svg+xml">
@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="JMael">
   <meta property="og:locale" content="es_PE">
   <meta property="og:title" content="BRACKET, sistema web de gestión clínica">
-  <meta property="og:description" content="Caso de prácticas preprofesionales: sistema web que conecta recepción, consultorio y caja de una clínica odontológica, con acceso por roles. React, TypeScript, Node.js y PostgreSQL.">
+  <meta property="og:description" content="Desarrollo individual de un sistema clínico que conecta agenda, expediente y Caja. Arquitectura modular con React, Express y PostgreSQL.">
   <meta property="og:url" content="https://jmael.me/projects/bracket.html">
   <meta property="og:image" content="https://jmael.me/assets/og/jmael-og.jpg">
   <meta property="og:image:width" content="1200">
@@ -79,6 +79,7 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="../assets/casos/casos.css">
 </head>
 <body class="case-page">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -98,8 +99,9 @@
       <a class="case-back" href="../proyectos/"><span aria-hidden="true">←</span> Proyectos</a>
       <h1 id="case-title">BRACKET</h1>
       <p class="case-subtitle">Sistema web para la operación de una clínica odontológica.</p>
+      <p class="case-study-notice">Sistema implementado en contexto clínico</p>
       <dl class="case-facts">
-        <div><dt>Mi participación</dt><dd>Diseño y desarrollo full-stack</dd></div>
+        <div><dt>Rol</dt><dd>Desarrollador Full Stack</dd></div>
         <div><dt>Contexto</dt><dd>Prácticas preprofesionales</dd></div>
         <div><dt>Tecnologías</dt><dd>React, TypeScript, Node.js, PostgreSQL</dd></div>
       </dl>
@@ -121,19 +123,50 @@
         <figcaption>Vista conceptual de la agenda de BRACKET con datos de demostración.</figcaption>
       </figure>
     </div>
-    <section class="shell case-story" aria-labelledby="story-title">
-      <h2 id="story-title">Sobre el proyecto</h2>
+    <section class="shell case-story case-chapter" aria-labelledby="bracket-problema">
+      <h2 id="bracket-problema">El problema</h2>
       <div>
-        <p>BRACKET reúne recepción, consultorio y caja en un sistema web. El proyecto surgió del trabajo con el personal de una clínica odontológica para ordenar la atención y la gestión diaria.</p>
-        <p>Participé en el levantamiento de requerimientos, la implementación de flujos de atención y los controles de acceso por rol. También realicé actualizaciones que conservaron las cuentas y los datos existentes e incorporé tutoriales para el equipo.</p>
-        <a class="inline-link" href="../contacto/">Conversar sobre el proyecto <span aria-hidden="true">↗</span></a>
+        <p>Recepción necesita saber qué atención viene y a quién derivarla. Consultorio necesita revisar el historial y registrar lo que hace. Caja necesita distinguir una atención cerrada de un cargo o un pago. El reto fue que los tres equipos pudieran trabajar sobre el mismo recorrido del paciente.</p>
+      </div>
+    </section>
+    <section class="shell case-story case-chapter" aria-labelledby="bracket-solucion">
+      <h2 id="bracket-solucion">La solución</h2>
+      <div>
+        <p>BRACKET conecta agenda, ficha y mesa clínica con los flujos administrativos de la clínica. El acceso por rol adapta las acciones disponibles a recepción, consultorio y administración. La agenda aporta el punto de partida y la ficha conserva el contexto de cada atención.</p>
+      </div>
+    </section>
+    <section class="shell case-story case-chapter" aria-labelledby="bracket-producto">
+      <h2 id="bracket-producto">El producto</h2>
+      <div>
+        <p>Desde una cita, el equipo puede consultar el resumen del paciente y abrir una atención. El trabajo clínico pasa por diagnóstico y tratamiento, y la operación continúa en caja, inventario o reportes según la tarea.</p>
+      </div>
+    </section>
+    <section class="shell case-story case-chapter" aria-labelledby="bracket-arquitectura">
+      <h2 id="bracket-arquitectura">Arquitectura</h2>
+      <div>
+        <ol class="case-flow" aria-label="Recorrido de una operación"><li><strong>React + TypeScript</strong><span>Interfaz de trabajo por rol.</span></li><li><strong>Express + Prisma</strong><span>Autorización, contratos y reglas del dominio.</span></li><li><strong>PostgreSQL</strong><span>Registros clínicos, agenda, caja y auditoría.</span></li></ol><p>El backend mantiene los módulos en una aplicación. El odontograma separa borradores y confirmaciones. El modelo representa los procedimientos, cargos y pagos como registros distintos para poder rastrear cada operación.</p>
+      </div>
+    </section>
+    <section class="shell case-story case-chapter" aria-labelledby="bracket-aporte">
+      <h2 id="bracket-aporte">Autoría y responsabilidad</h2>
+      <div>
+        <p><strong>Autoría:</strong> Desarrollo individual.</p>
+        <p><strong>Responsabilidad:</strong> Desarrollo integral del producto, según el alcance verificable de este proyecto.</p>
+        <p>Levanté requerimientos con el equipo de la clínica y diseñé la arquitectura modular, el modelo de datos y las interfaces por rol. Implementé los flujos entre recepción, agenda, expediente, mesa clínica y Caja, con sus reglas y controles de acceso. También asumí las pruebas funcionales, la preparación de materiales para el equipo y el despliegue y mantenimiento documentados.</p>
+        <p class="case-study-notice">Usé herramientas de programación asistida por IA como apoyo. Asumí la dirección técnica, las decisiones de ingeniería y la responsabilidad por el resultado.</p>
+      </div>
+    </section>
+    <section class="shell case-story case-chapter" aria-labelledby="bracket-validacion">
+      <h2 id="bracket-validacion">Validación</h2>
+      <div>
+        <p>Validé el cierre de atención, la creación del cargo y el registro del pago con datos sintéticos y una base PostgreSQL desechable.</p><p><a class="inline-link" href="../contacto/">Conversar sobre el proyecto <span aria-hidden="true">↗</span></a></p>
       </div>
     </section>
   </main>
   <footer class="case-footer">
     <div class="shell case-footer-inner">
       <a href="../proyectos/">← Todos los proyectos</a>
-      <a href="ecoregistro.html"><span>Siguiente proyecto</span><strong>EcoRegistro ↗</strong></a>
+      <a href="lithos-v3.html"><span>Siguiente proyecto</span><strong>Lithos V3 ↗</strong></a>
     </div>
   </footer>
   <button class="quick-menu round-control" type="button" aria-label="Menú" aria-haspopup="dialog" aria-controls="quick-drawer" hidden><span class="round-surface" aria-hidden="true"></span><span class="round-label round-menu-icon" aria-hidden="true"></span></button>

@@ -1,0 +1,74 @@
+/* Capa de los casos de estudio. Reutiliza la tipografía y las variables del portafolio. */
+.case-story.case-chapter {
+  border-top: 1px solid var(--line);
+}
+.case-study-media {
+  padding-bottom: clamp(2.5rem, 5vw, 5rem);
+}
+.case-study-media figure {
+  margin: 0;
+}
+.case-study-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+.case-study-media .case-mobile {
+  max-width: 24.375rem;
+  margin-inline: auto;
+}
+.case-study-notice {
+  color: var(--muted);
+  font-size: .84rem;
+}
+.case-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .8rem;
+  padding: 0;
+  margin: 1.5rem 0;
+  list-style: none;
+}
+.case-flow li {
+  border-top: 1px solid var(--line);
+  padding-top: .6rem;
+  overflow-wrap: anywhere;
+}
+.case-flow li span,
+.study-teaser {
+  display: block;
+  font-size: .83rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.study-teaser { margin-top: .25rem; }
+.study-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: var(--paper, #f1f1ee);
+}
+@media (max-width: 760px) {
+  .case-flow { grid-template-columns: 1fr; }
+}
+
+.work-preview[data-current="help"] [data-art="help"],
+.work-preview[data-current="lithos21"] [data-art="lithos21"],
+.work-preview[data-current="contable21"] [data-art="contable21"],
+.work-preview[data-current="ptf21"] [data-art="ptf21"] {
+  opacity: 1;
+  visibility: visible;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .work-preview[data-current="help"] [data-art="help"],
+  .work-preview[data-current="lithos21"] [data-art="lithos21"],
+  .work-preview[data-current="contable21"] [data-art="contable21"],
+  .work-preview[data-current="ptf21"] [data-art="ptf21"] {
+    transform: none;
+    transition-delay: 0s;
+  }
+}
+
+.study-wordmark { font-size: clamp(1.35rem, 3.7vw, 3.5rem); }
