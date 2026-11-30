@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <style>@view-transition { navigation: auto; }</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f4f1">
+  <title>PTF-110: análisis de reportes Excel de perforación | JMael</title>
+  <meta name="description" content="Herramienta en React y TypeScript para importar reportes de perforación desde Excel, validar los registros y consultar indicadores por turno.">
+  <link rel="canonical" href="https://jmael.me/projects/ptf-110.html">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/jmael-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JMael">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="PTF-110">
+  <meta property="og:description" content="Herramienta en React y TypeScript para importar reportes de perforación desde Excel, validar los registros y consultar indicadores por turno.">
+  <meta property="og:url" content="https://jmael.me/projects/ptf-110.html">
+  <meta property="og:image" content="https://jmael.me/assets/og/jmael-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="J. Samuel, desarrollador de software y aplicaciones web en Puno, Perú.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/lenis-1.3.29.css">
+  <link rel="stylesheet" href="../creative-portfolio.css?v=20261127y">
+  <script src="../assets/lenis-1.3.29.min.js" defer></script>
+  <script src="../creative-portfolio.js?v=20261127y" defer></script>
+  <link rel="stylesheet" href="../assets/casos/casos.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://jmael.me/projects/ptf-110.html#webpage",
+      "url": "https://jmael.me/projects/ptf-110.html",
+      "name": "PTF-110: análisis de reportes Excel de perforación",
+      "inLanguage": "es-PE",
+      "isPartOf": {
+        "@id": "https://jmael.me/#website"
+      },
+      "author": {
+        "@id": "https://jmael.me/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://jmael.me/projects/ptf-110.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://jmael.me/projects/ptf-110.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://jmael.me/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Proyectos",
+          "item": "https://jmael.me/proyectos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PTF-110",
+          "item": "https://jmael.me/projects/ptf-110.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header" id="inicio">
+    <div class="shell header-inner">
+      <a class="brand" href="../" aria-label="JMael, inicio">jmael<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-primary" hidden>Menú</button>
+      <nav class="site-nav" id="nav-primary" aria-label="Navegación principal">
+        <a href="../proyectos/" class="case-nav-current" aria-current="location"><span class="nav-label">Proyectos</span></a>
+        <a href="../sobre-mi/" data-menu-section="#perfil"><span class="nav-label">Sobre mí</span></a>
+        <a href="../contacto/" data-menu-section="#contacto"><span class="nav-label">Contacto</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="shell case-header" aria-labelledby="case-title">
+      <a class="case-back" href="../proyectos/"><span aria-hidden="true">←</span> Proyectos</a>
+      <h1 id="case-title">PTF-110</h1>
+      <p class="case-subtitle">Lectura de reportes Excel.</p>
+      <p class="case-study-notice">Herramienta local demostrada</p>
+      <dl class="case-facts">
+        <div><dt>Contexto</dt><dd>Herramienta operativa</dd></div>
+        <div><dt>Rol</dt><dd>Desarrollador Full Stack</dd></div>
+        <div><dt>Tecnologías</dt><dd>React, TypeScript, SheetJS, ECharts y Vitest</dd></div>
+      </dl>
+    </section>
+    <section class="shell case-story case-chapter" aria-labelledby="problema">
+      <h2 id="problema">El problema</h2><div><p>Los reportes de turnos llegaban en Excel y resultaba laborioso contrastar perforación, horómetros y labores antes de revisar indicadores.</p></div>
+    </section>
+    <section class="shell case-story case-chapter" aria-labelledby="solucion">
+      <h2 id="solucion">La solución</h2><div><p>El navegador lee archivos .xlsx y .xls a través de SheetJS. Cruza Base_Diaria con Labores, normaliza fechas y números y señala duplicados, diferencias de horómetro y discrepancias de fórmula. Presenta indicadores, filtros y detalle de turnos.</p></div>
+    </section>
+    <section class="shell case-story case-chapter" aria-labelledby="aporte">
+      <h2 id="aporte">Autoría y responsabilidad</h2>
+      <div>
+        <p><strong>Autoría:</strong> Desarrollo individual.</p>
+        <p><strong>Responsabilidad:</strong> Desarrollo integral del producto, según el alcance verificable de este proyecto.</p>
+        <p>Definí el flujo de importación y revisión de reportes de turnos. Diseñé el tablero e implementé en el navegador la lectura de Excel, la normalización, las reglas de calidad, los indicadores y sus filtros. Probé la importación con un Excel sintético y verifiqué la detección de una fila por revisar.</p>
+        <p class="case-study-notice">Usé herramientas de programación asistida por IA como apoyo. Asumí la dirección técnica, las decisiones de ingeniería y la responsabilidad por el resultado.</p>
+      </div>
+    </section>
+    <section class="shell case-story case-chapter" aria-labelledby="validacion">
+      <h2 id="validacion">Validación</h2><div><p>Importé 12 registros sintéticos. La pantalla mostró 186 taladros, 566,9 m y una fila por revisar. Build correcto y las 10 pruebas enfocadas de privacidad pasaron.</p>
+<p class="case-study-notice">La comprobación del Excel se realizó con un archivo sintético.</p>
+</div>
+    </section>
+  </main>
+  <footer class="case-footer">
+    <div class="shell case-footer-inner">
+      <a href="lithos-v3.html">← Lithos V3</a>
+      <a href="sistema-contable-constructora.html"><span>Siguiente proyecto</span><strong>Sistema contable para constructora ↗</strong></a>
+    </div>
+  </footer>
+  <button class="quick-menu round-control" type="button" aria-label="Menú" aria-haspopup="dialog" aria-controls="quick-drawer" hidden><span class="round-surface" aria-hidden="true"></span><span class="round-label round-menu-icon" aria-hidden="true"></span></button>
+  <dialog class="quick-drawer" id="quick-drawer" aria-label="Menú" data-lenis-prevent>
+    <div class="drawer-top">
+      <h2>Navegación</h2>
+      <form method="dialog">
+        <button class="drawer-close round-control" type="submit" aria-label="Cerrar menú"><span class="round-surface" aria-hidden="true"></span><span class="round-label drawer-close-icon" aria-hidden="true"></span></button>
+      </form>
+    </div>
+    <nav class="drawer-list" aria-label="Navegación rápida">
+      <a href="../#inicio">Inicio</a>
+      <a href="../proyectos/" data-menu-section="#proyectos" aria-current="location">Proyectos</a>
+      <a href="../sobre-mi/" data-menu-section="#perfil">Sobre mí</a>
+      <a href="../contacto/" data-menu-section="#contacto">Contacto</a>
+    </nav>
+    <div class="drawer-social">
+      <h3>Enlaces</h3>
+      <a href="https://github.com/SamuelShiw" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/j-samuell/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </dialog>
+  <div class="section-wipe" aria-hidden="true" hidden></div>
+</body>
+</html>
