@@ -183,17 +183,13 @@ a, button, summary { touch-action: manipulation; }
   .work-preview[data-current="eco"] [data-art="eco"],
   .work-preview[data-current="jmael"] [data-art="jmael"] { transform: none; transition-delay: 0s; }
 }
-.preview-bracket { background: #343434; }
-.mini-window { width: 98%; aspect-ratio: 16 / 10; color: #272727; background: #f3f3f3; border-radius: .4rem; box-shadow: 0 .8rem 2.1rem #10101070; overflow: hidden; display: grid; grid-template-rows: 23% 1fr; }
-.mini-header { background: #e5e5e5; display: flex; justify-content: space-between; align-items: center; padding-inline: 6%; font-size: clamp(.6rem, 1vw, .88rem); }
-.mini-body { display: grid; grid-template-columns: 24% 1fr; }
-.mini-sidebar { background: #efefef; padding: 22% 17%; }
-.mini-sidebar i { display: block; background: #cdcdcd; height: 7%; margin-bottom: 17%; }
-.mini-sidebar i:first-child { background: #999999; }
-.mini-agenda { padding: 6%; font-size: clamp(.55rem, 1.2vw, .95rem); display: grid; grid-template-rows: auto 1fr; gap: 4%; }
-.mini-calendar { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4%; padding: 4%; background: #fff; }
-.mini-calendar i { height: 46%; background: #cccccc; border-radius: .2rem; border-left: .15rem solid #626262; }
-.mini-calendar i:nth-child(2n) { margin-top: 28%; background: #bdbdbd; border-color: #565656; }
+.study-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: var(--paper, #f1f1ee);
+}
 .preview-eco { background: #4b4b49; }
 .mini-phone { display: flex; flex-direction: column; justify-content: center; gap: .45em; width: 36%; min-height: 78%; border-radius: 1rem; border: .25rem solid #373737; color: #242424; background: #eeeeea; padding: 6% 5%; font-size: clamp(.58rem, 1.3vw, 1rem); }
 .phone-status { font-size: .67em; }
