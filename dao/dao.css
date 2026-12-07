@@ -397,3 +397,16 @@ a { color: inherit; }
   *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
   .steps { --progress: 1 !important; }
 }
+
+.hero { padding-bottom: clamp(2.5rem, 6vw, 5rem); }
+.hero h1 { max-width: 23ch; font-size: clamp(2.1rem, 4vw, 3.8rem); }
+.bracket-case {
+  display: grid; gap: .85rem; justify-items: start; min-width: 0;
+  padding: clamp(1rem, 2.5vw, 2rem); border: 1px solid var(--line-dark);
+  border-radius: var(--radius-lg); background: var(--navy);
+}
+.bracket-case img { display: block; width: 100%; height: auto; border-radius: .5rem; }
+.bracket-case figcaption { margin-top: .5rem; color: var(--muted-dark); font-size: .85rem; }
+.service-options { display: grid; gap: 1rem; }
+@media (min-width: 48rem) { .service-options { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+#equipo-title + p { max-width: 60ch; margin-block: 1rem; }
