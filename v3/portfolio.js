@@ -104,21 +104,47 @@ function changeShot(dir){
   slide=(slide+dir+current.shots.length)%current.shots.length;
   drawShot();
 }
+const flows={
+ 'ptf-110':['Partes de turno','Validación de datos','Informe de perforación'],
+ ecoregistro:['Registro en campo','Guardado local','Sincronización'],
+ 'sistema-contable-constructora':['Empresa','Obra','Centro de costo'],
+ jmael:['Modelo 3D','Movimiento al deslizar','Galería de proyectos']
+};
 function showCase(p){
-  const next=projects[(projects.indexOf(p)+1)%projects.length];
-  inside.innerHTML=`<article class="case">
-    <div class="kicker">${p.status}</div><h2 id="name">${p.name}</h2>
-    <h3>${p.question}</h3><p>${p.context}</p>
-    ${p.shots?`<figure><button id="enlarge" aria-label="Ampliar captura"><img id="shot" width="1440" height="900" style="height:auto"></button><figcaption id="label" aria-live="polite"></figcaption></figure>
-    <div class="gallery" ${p.shots.length===1?'style="display:none"':''}><button class="round" id="back" aria-label="Captura anterior"><svg class="left"><use href="#arrow"/></svg></button><output id="counter"></output><button class="round" id="forward" aria-label="Captura siguiente"><svg><use href="#arrow"/></svg></button></div>`:''}
-    <h3>Mi aporte</h3><p>${p.decision}</p><p class="stack">${p.stack}</p>
+  const i=projects.indexOf(p), next=projects[(i+1)%projects.length], prev=projects[(i+projects.length-1)%projects.length];
+  const tones=['#ffb1b7','#8baecb','#b5beff','#f4c787','#93d4b9','#abc0db','#89aaff'];
+  inside.innerHTML=`<article class="case" style="--tone:${tones[i]}">
+    <div class="casebar"><a class="round" href="#${prev.id}" aria-label="Proyecto anterior, ${prev.name}"><svg class="left"><use href="#arrow"/></svg></a>
+    <span>Proyecto <b>0${i+1}</b> / 07</span>
+    <a class="round" href="#${next.id}" aria-label="Proyecto siguiente, ${next.name}"><svg><use href="#arrow"/></svg></a></div>
+    <div class="inner"><h2 id="name">${p.name}<span>.</span></h2>
+    <p class="type">${p.type}</p>
+    <div class="state"><i></i>${p.status}</div>
+    ${p.shots?`<figure><button id="enlarge" aria-label="Ampliar captura"><img id="shot" width="1440" height="900" style="height:auto"><span><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg></span></button>
+    <figcaption><span id="label" aria-live="polite"></span>
+    <span class="gallery" ${p.shots.length===1?'style="display:none"':''}><button class="round" id="back" aria-label="Captura anterior"><svg class="left"><use href="#arrow"/></svg></button><output id="counter"></output><button class="round" id="forward" aria-label="Captura siguiente"><svg><use href="#arrow"/></svg></button></span></figcaption></figure>`:
+    `<ol class="flow">${flows[p.id].map((s,j)=>`<li><b>0${j+1}</b>${s}</li>`).join('')}</ol>`}
+    <div class="story"><div><h3>${p.question}</h3><p>${p.context}</p></div>
+    <div><h3>Mi aporte</h3><p>${p.decision}</p></div></div>
+    <ul class="tools">${p.stack.split(' · ').map(s=>'<li>'+s+'</li>').join('')}</ul>
     <div class="actions"><a class="pill" href="https://jmael.me/projects/${p.id}.html">Ficha técnica ${arrow}</a><a class="plain" href="#${next.id}">Siguiente · ${next.name}<svg><use href="#arrow"/></svg></a></div>
-    </article>`;
+    </div></article>`;
   if(!p.shots)return;
   drawShot();
   $('#back').onclick=()=>changeShot(-1);
   $('#forward').onclick=()=>changeShot(1);
-  $('#enlarge').onclick=()=>{
+  const area=$('#enlarge');
+  let touch,swiped=false;
+  area.ontouchstart=e=>{touch=e.touches.length===1?e.touches[0]:null;swiped=false};
+  area.ontouchend=e=>{
+    if(!touch||p.shots.length<2)return;
+    const dx=e.changedTouches[0].clientX-touch.clientX, dy=e.changedTouches[0].clientY-touch.clientY;
+    if(Math.abs(dx)>42 && Math.abs(dx)>Math.abs(dy)*1.5){
+      swiped=true;changeShot(dx<0?1:-1);
+    }
+  };
+  area.onclick=e=>{
+    if(swiped&&e.detail){swiped=false;return}
     scrollTop=detail.scrollTop;
     zoomed=true;
     inside.innerHTML='<div class="zoom" tabindex="0"><img id="name" src="'+$('#shot').src+'" alt="'+$('#shot').alt+'"></div>';

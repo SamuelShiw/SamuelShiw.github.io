@@ -97,7 +97,7 @@ dialog[open]{animation:enter .35s var(--ease)}
 .case h3{font-size:25px;letter-spacing:-.04em;margin-top:32px}
 .case p{font-size:18px;margin-top:12px;max-width:none}
 .case figure{margin:26px 0}
-.case figure button{width:100%}.case figure img{display:block;width:100%;border:1px solid var(--line);border-radius:10px;cursor:zoom-in}
+.case figure img{display:block;width:100%;border:1px solid var(--line);border-radius:10px;cursor:zoom-in}
 .case .actions{flex-wrap:wrap;gap:16px}
 .case output{font-size:14px;color:var(--muted)}
 .gallery{display:flex;align-items:center;gap:12px}
@@ -220,3 +220,50 @@ dialog[open]::backdrop{animation:fade .32s both}
   #stage img{top:71%;height:42%}
 }
 @media(min-width:761px) and (max-width:900px){h1{font-size:8.6vw}.intro p{font-size:2.55vw}}
+.bio img{filter:none;object-position:50% 23%}
+dialog:has(.case){width:min(980px,94vw);scrollbar-width:thin;max-height:92dvh;box-shadow:0 28px 110px #07133740}
+dialog:has(.case) .dismiss{top:10px;margin:10px 16px -54px auto;width:44px;height:44px;z-index:4}
+.case{padding:0;--in:clamp(24px,4.8vw,60px)}
+.casebar,.state,.case figcaption,.tools,.flow,.flow li{display:flex;align-items:center}
+.casebar{position:sticky;top:0;z-index:3;padding:10px 18px;gap:16px;font-size:14px;color:#626573;background:#ffffffed;backdrop-filter:blur(22px);border-bottom:1px solid #0001;font-variant-numeric:tabular-nums}
+.casebar b{color:var(--ink)}
+.casebar .round{width:44px;height:44px}
+.case .inner{padding:34px var(--in) 46px}
+.case .type{font-size:clamp(19px,2vw,26px);margin:6px 0 13px;line-height:1.2}
+.state{font-size:14px;gap:8px;color:#535764}
+.state i{width:8px;height:8px;border-radius:50%;background:var(--blue);flex:none}
+.case figure{margin:24px 0 34px}
+#enlarge,.flow{border-radius:20px;background:radial-gradient(ellipse at top left,#ffffffb5,transparent 74%),var(--tone);overflow:hidden}
+#enlarge{width:100%;padding:5% 9%;display:block;position:relative;touch-action:pan-y pinch-zoom;cursor:zoom-in}
+#enlarge img{border:none;box-shadow:0 18px 40px -10px #1c0e344a,0 1px 4px #0001}
+#enlarge span{position:absolute;bottom:12px;right:12px;border-radius:50%;background:#10121aec;color:white;padding:11px}
+.case figcaption{justify-content:space-between;gap:15px;font-size:14px;line-height:1.45;margin-top:15px}
+.case .gallery{flex:none;gap:10px}
+.case .gallery button{width:44px;height:44px}
+.case .story{display:grid;grid-template-columns:1fr 1fr;gap:6%;border-top:1px solid var(--line);padding-top:32px}
+.story h3{margin:0;line-height:1.15;font-size:24px;text-wrap:balance}
+.story p{font-size:17px;line-height:1.58;letter-spacing:-.022em}
+.tools,.flow{list-style:none;padding:0;margin:28px 0 0;gap:8px;flex-wrap:wrap}
+.tools li{background:var(--mist);padding:7px 13px;border-radius:20px;font-size:14px}
+.case .actions{border-top:1px solid var(--line);padding-top:24px;justify-content:space-between;margin-top:30px}
+.flow{padding:6% 5%;margin:24px 0 32px;gap:14px}
+.flow li{align-items:start;flex:1;flex-direction:column;background:#ffffffdc;box-shadow:0 10px 28px #14244012;padding:21px;border-radius:15px;font-size:20px;letter-spacing:-.045em;line-height:1.2;font-weight:580;gap:28px;align-self:stretch}
+.flow b{font-size:14px;color:var(--blue)}
+@media(max-width:700px){
+ dialog:has(.case){margin:0;width:100vw;max-width:none;height:100dvh;max-height:none;border-radius:0}
+ .case{--in:5.5vw}
+ .case .inner{padding-top:24px}
+ .casebar{padding-left:var(--in);gap:12px}
+ .case h2{font-size:clamp(33px,10.7vw,52px)}
+ .case .story{grid-template-columns:1fr;gap:25px;padding-top:24px}
+ .story p{font-size:16px}
+ #enlarge{padding:6%;border-radius:16px}
+ #enlarge img{border-radius:7px}
+ #enlarge span{bottom:6px;right:6px;padding:8px}
+ .case figcaption{flex-direction:column;align-items:start;font-size:13px}
+ .case .gallery{align-self:center;gap:20px}
+ .case figure{margin-bottom:20px}
+ .case .actions{flex-direction:column;align-items:stretch;gap:8px}
+ .flow li{flex:none;width:100%;flex-direction:row;align-items:center;font-size:17px;gap:14px;padding:16px}
+ .flow{gap:9px}
+}
