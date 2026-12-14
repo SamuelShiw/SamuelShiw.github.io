@@ -60,7 +60,7 @@ const films=[
 const $=selector=>document.querySelector(selector);
 const arrow='<svg class="ne" aria-hidden="true"><use href="#arrow"/></svg>';
 const rail=$('#rail'), detail=$('#detail'), inside=$('#inside');
-const shotURL=path=>'../assets/casos/'+path+'.webp';
+const shotURL=path=>'assets/casos/'+path+'.webp';
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 for(const p of projects){
   const link=document.createElement('a');
@@ -76,7 +76,7 @@ for(const p of projects){
   }
 }
 films.forEach(([slug,name,duration,desc],i)=>{
-  $('#films').insertAdjacentHTML('beforeend','<a class="movie" href="#'+slug+'"><span class="visual"><img src="media/0'+(i+1)+'.webp" alt="" loading="lazy"><span class="round"><svg><use href="#play"/></svg></span></span><span class="caption"><strong>'+name+'.exe</strong><small>00'+(i+1)+' · '+duration+'</small></span></a>');
+  $('#films').insertAdjacentHTML('beforeend','<a class="movie" href="#'+slug+'"><span class="visual"><img src="v3/media/0'+(i+1)+'.webp" alt="" loading="lazy"><span class="round"><svg><use href="#play"/></svg></span></span><span class="caption"><strong>'+name+'.exe</strong><small>00'+(i+1)+' · '+duration+'</small></span></a>');
 });
 function controls(){
   $('#prev').disabled=rail.scrollLeft<=2;
@@ -156,7 +156,7 @@ function route(){
   if(current)showCase(current);
   else{
     const n=index+1;
-    inside.innerHTML=`<video controls playsinline preload="metadata" poster="media/0${n}.webp" src="media/0${n}.mp4" aria-label="${films[index][3]}"></video><h2 class="film-title" id="name">00${n} · ${films[index][1]}.exe</h2>`;
+    inside.innerHTML=`<video controls playsinline preload="metadata" poster="v3/media/0${n}.webp" src="v3/media/0${n}.mp4" aria-label="${films[index][3]}"></video><h2 class="film-title" id="name">00${n} · ${films[index][1]}.exe</h2>`;
   }
   if(!detail.open)detail.showModal();
   detail.scrollTop=0;
