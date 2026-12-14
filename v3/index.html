@@ -1,206 +1,81 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-PE">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>J. Samuel — Software y experimentos 3D</title>
-<style>
-*{box-sizing:border-box}
-:root{--ink:#191917;--red:#d4361d;--line:#cac8bf;--paper:#f6f5ef}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px Arial,Helvetica,sans-serif}
-a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}
-button{border:none;background:none;padding:0}
-:focus-visible{outline:3px solid var(--red);outline-offset:5px}
-.page{max-width:1680px;min-height:100svh;margin:auto;padding:0 5.5vw;display:flex;flex-direction:column}
-header,nav,.row,footer,.links,.controls{display:flex;align-items:center;justify-content:space-between}
-header{height:100px;border-bottom:1px solid var(--line)}
-.brand{font-size:32px;letter-spacing:-2px;font-weight:700}
-.brand b,em{color:var(--red);font-style:normal}
-nav{gap:38px;font-size:15px}
-a:hover{color:var(--red)}
-main{flex:1;display:grid;grid-template-columns:48% 52%;align-items:center;padding:28px 0}
-.mono,small{font:12px/1.4 'Courier New',monospace;text-transform:uppercase;letter-spacing:1.2px}
-.eyebrow{display:flex;align-items:center;gap:12px}
-.eyebrow:before{content:'';width:9px;height:9px;background:var(--red);border-radius:50%}
-h1{font-size:clamp(74px,9.4vw,156px);letter-spacing:-.092em;line-height:.96;margin:28px 0 24px -.045em}
-p{font-size:clamp(22px,2.14vw,36px);line-height:1.19;letter-spacing:-.048em;max-width:17em;margin:0;text-wrap:balance}
-.links{justify-content:flex-start;gap:27px;margin-top:42px;font-size:15px}
-.cta{color:white;background:var(--ink);padding:17px 24px;border-radius:100px;display:inline-flex;gap:27px}
-.cta:hover{background:var(--red);color:white}
-.scene{position:relative;min-width:0}
-.stage{position:relative;height:clamp(380px,55vh,700px);isolation:isolate;touch-action:pan-y;cursor:grab}
-.stage:active{cursor:grabbing}
-.stage:before,.stage:after{content:"";position:absolute;inset:5% 0;background:linear-gradient(var(--line),var(--line)) left top/16px 1px,linear-gradient(var(--line),var(--line)) left top/1px 16px,linear-gradient(var(--line),var(--line)) right top/16px 1px,linear-gradient(var(--line),var(--line)) right top/1px 16px;background-repeat:no-repeat;pointer-events:none}
-.stage:after{transform:scaleY(-1)}
-.orbit{position:absolute;inset:7% 0;margin:auto;height:86%;aspect-ratio:1;border:1px dashed #d9d6cc;border-radius:100%;z-index:-1;max-width:96%;max-height:44vw}
-.stage canvas,.fallback{position:absolute;width:100%;height:100%;inset:0}
-.shadow{height:9%;width:60%;position:absolute;bottom:3%;left:20%;background:radial-gradient(ellipse,#241e1633,transparent 68%);filter:blur(6px);z-index:-1}
-.tag,.pause{position:absolute;right:14px;bottom:8%;font:11px monospace;color:#55554f}
-.pause{top:8%;bottom:auto;font-size:16px;min-width:36px;min-height:36px;border-radius:50%;border:1px solid var(--line)}
-.controls{justify-content:center;gap:clamp(16px,2vw,44px)}
-.controls button{color:#63635a;padding:13px 0;font-size:15px;border-bottom:2px solid transparent}
-.controls small{margin-right:6px;font-size:10px}
-.controls [aria-pressed=true]{color:var(--ink);border-color:var(--red)}
-[aria-pressed=true] small{color:var(--red)}
-footer{border-top:1px solid var(--line);padding:26px 0 32px;gap:20px}
-footer a{font-size:19px;letter-spacing:-.04em;display:flex;align-items:center;gap:16px}
-footer em{font-size:22px}
-@media(max-width:800px){
-.page{padding:0 6vw}
-header{height:72px}.brand{font-size:25px}nav{gap:16px;font-size:13px}
-main{display:flex;flex-direction:column;align-items:stretch;justify-content:center;padding:34px 0 18px}
-h1{font-size:17vw;margin:17px 0 15px}
-p{font-size:clamp(21px,5.5vw,30px)}
-.links{margin-top:22px;gap:21px;font-size:14px}.cta{padding:14px 18px;gap:19px}
-.scene{margin-top:14px}.stage{height:clamp(290px,39svh,480px)}.orbit{max-height:77vw}
-.controls{gap:19px}.controls button{font-size:14px}
-.mono{font-size:10px}footer{align-items:start;flex-direction:column;gap:8px;padding:18px 0 22px}footer a{font-size:17px}.tag{font-size:10px}
-}
-@media(max-width:370px){nav{gap:10px;font-size:12px}.controls{gap:13px}.controls small{display:none}}
-</style>
+<meta name="theme-color" content="#f7f8fa">
+<meta name="description" content="J. Samuel, diseñador y desarrollador de software en Puno, Perú. Sistemas para clínicas y minería, aplicaciones móviles y animación con código.">
+<title>J. Samuel — Diseño y desarrollo de software en Puno</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23274fff' d='M13 5h10L11 35H1zm14 0h10L25 35H15z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js"}}</script>
 </head>
-<body>
-<div class="page">
-<header><a class="brand" href="https://jmael.me/">jmael<b>.</b></a>
-<nav aria-label="Principal"><a href="https://jmael.me/proyectos/">Proyectos</a><a href="https://jmael.me/sobre-mi/">Sobre mí</a><a href="https://jmael.me/contacto/">Contacto ↗</a></nav></header>
+<body id="inicio">
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.8Q6 2.6 7 3.2l14 8.1q1 .7 0 1.4L7 20.8q-1 .6-1-.6z"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+</svg>
+<a class="skip" href="#proyectos">Saltar a proyectos</a>
+<header><div class="wrap bar">
+<a class="logo" href="#inicio" aria-label="JMael, inicio"><svg viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M13 5h10L11 35H1zm14 0h10L25 35H15z"/></svg>jmael</a>
+<nav id="nav"><a href="#proyectos">Proyectos</a><a href="#laboratorio">Laboratorio</a><a href="#sobre-mi">Sobre mí</a></nav>
+<a class="talk pill" href="#contacto">Hablemos <svg class="ne"><use href="#arrow"/></svg></a>
+<button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menú"><span></span><span></span></button>
+</div></header>
 <main>
-<section>
-<div class="eyebrow mono">Puno, Perú &nbsp; / &nbsp; Desarrollo full stack</div>
-<h1>J. Samuel<em>.</em></h1>
-<p>Construyo software para el trabajo real y exploro el 3D con código.</p>
-<div class="links"><a class="cta" href="https://jmael.me/proyectos/">Ver proyectos <span>↗</span></a><a href="https://jmael.me/sobre-mi/">Mi trayectoria →</a></div>
-</section>
-<section class="scene" aria-label="Explora mi trabajo">
-<div class="stage">
-<div class="orbit"></div><div class="shadow"></div>
-<svg class="fallback" viewBox="0 0 400 400" aria-hidden="true"><defs><path id="slice" d="M40 186 88 117 225 93 360 173 284 240 119 232Z"/></defs><g stroke="#f6f5ef" fill="#282726"><use href="#slice" y="88"/><use href="#slice" y="62"/><use href="#slice" y="36" fill="#e43416"/><use href="#slice" y="10"/><use href="#slice" y="-16"/><use href="#slice" y="-42"/></g></svg>
-<canvas aria-hidden="true"></canvas><span class="tag">01 / 03</span>
-<button class="pause" hidden aria-label="Pausar movimiento">Ⅱ</button>
+<section class="hero wrap" aria-label="Presentación">
+<div class="intro">
+<div class="place"><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0"/><circle cx="12" cy="10" r="2.6"/></svg>Puno, Perú</div>
+<h1>J. Samuel<span>.</span></h1>
+<p>Diseño y desarrollo software.<br><span>Experimento con 3D e IA.</span></p>
+<div class="actions"><a class="pill" href="#proyectos">Ver proyectos <svg class="down"><use href="#arrow"/></svg></a><a class="plain" href="#sobre-mi">Sobre mí <svg class="se"><use href="#arrow"/></svg></a></div>
 </div>
-<div class="controls" role="group" aria-label="Facetas del portafolio">
-<button aria-pressed="true"><small>01</small>Campo</button>
-<button aria-pressed="false"><small>02</small>Sistemas</button>
-<button aria-pressed="false"><small>03</small>Laboratorio</button>
-</div>
+<div class="studio">
+<div id="stage" role="img" aria-label="Nudo metálico en 3D. Gíralo arrastrando o con las flechas del teclado."><img src="media/knot.webp" alt="" fetchpriority="high"></div>
+<div class="palette" role="group" aria-label="Acabado de la escultura">
+<button aria-label="Cobalto" aria-pressed="true" data-tint=".03,.23,1"></button>
+<button aria-label="Titanio" aria-pressed="false" data-tint=".63,.66,.71"></button>
+<button aria-label="Cobre" aria-pressed="false" data-tint="1,.35,.09"></button>
+<button id="pause" aria-label="Pausar giro"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3"/></svg><svg><use href="#play"/></svg></button>
+</div></div>
 </section>
+<section id="proyectos" class="white section">
+<div class="wrap">
+<div class="line"><h2>Proyectos<span>.</span></h2>
+<div class="line arrows"><button class="round" aria-label="Proyecto anterior" id="prev"><svg class="left"><use href="#arrow"/></svg></button><button class="round" aria-label="Proyecto siguiente" id="next"><svg><use href="#arrow"/></svg></button></div></div>
+<div id="rail" role="region" aria-label="Proyectos destacados" aria-roledescription="carrusel"></div>
+<div id="archive"></div>
+<noscript><a href="https://jmael.me/proyectos/">Explorar el catálogo de proyectos</a></noscript>
+</div></section>
+<section class="section" id="laboratorio"><div class="wrap">
+<div class="kicker"><i></i> Laboratorio</div>
+<h2>human.exe<span>.</span></h2>
+<p>¿Qué forma tiene el ruido? ¿Y un segundo? Una serie de cortos donde experimento con código, sonido e inteligencia artificial.</p>
+<div id="films"></div>
+</div></section>
+<section id="sobre-mi" class="white section"><div class="wrap bio">
+<figure><img loading="lazy" alt="Retrato editorial de Samuel" src="../assets/j-samuel-retrato-editorial.webp"><figcaption>Retrato generado con IA</figcaption></figure>
+<div><div class="kicker"><i></i> Sobre mí</div>
+<h2>Del campo<br>al código<span>.</span></h2>
+<p>Antes de desarrollar software, trabajé como ayudante de perforista. Hoy, cuando diseño una pantalla, pienso en quien va a usarla al final de un turno.</p>
+<details open><summary>Formación en SENATI</summary><p>Estudio Ingeniería de Software con Inteligencia Artificial. En EcoRegistro trabajé en un problema que conozco de campo, guardar información cuando se pierde la señal.</p></details>
+<details><summary>Prácticas en una clínica dental</summary><p>Diseñé e implementé BRACKET. Seguí el recorrido de una cita para decidir qué debía ver cada persona en recepción, consultorio y caja.</p></details>
+<details><summary>Diseño y desarrollo independiente</summary><p>Trabajo desde Puno. Observo cómo se hace una tarea, dibujo el flujo y construyo la aplicación, desde la interfaz hasta la base de datos. En human.exe también investigo cómo contar historias con animación.</p></details>
+<div class="actions"><a class="plain" href="https://jmael.me/assets/CV-Jose-Samuel-Quispe.pdf">Ver mi CV <svg class="ne"><use href="#arrow"/></svg></a></div>
+</div></div></section>
 </main>
-<footer aria-live="polite"><div class="mono" id="category">Proyecto destacado / Minería</div>
-<a id="project" href="https://jmael.me/projects/lithos-v3.html"><span>Lithos V3 · Costos y operación minera</span> <em>↗</em></a></footer>
-</div>
+<footer class="section wrap" id="contacto">
+<div class="kicker"><i></i> Contacto</div>
+<h2>Hablemos<span>.</span></h2>
+<div class="actions"><a class="pill" href="mailto:sumailqm10@gmail.com">sumailqm10@gmail.com <svg class="ne"><use href="#arrow"/></svg></a><a class="plain" href="https://wa.me/51901036216">WhatsApp <svg class="ne"><use href="#arrow"/></svg></a></div>
+<div class="line foot"><a href="https://github.com/SamuelShiw">GitHub</a><a href="https://www.linkedin.com/in/j-samuell/">LinkedIn</a><a href="https://jmael.me/dao/">DAO</a><a href="#inicio" class="round" aria-label="Volver arriba"><svg class="up"><use href="#arrow"/></svg></a></div>
+</footer>
+<dialog id="detail" aria-labelledby="name"><button class="round dismiss" aria-label="Cerrar"><svg><use href="#close"/></svg></button><div id="inside"></div></dialog>
+<script src="portfolio.js"></script>
 <script type="module">
-const $=s=>document.querySelector(s);
-const projects=[
- ['Minería','Lithos V3 · Costos y operación minera','https://jmael.me/projects/lithos-v3.html'],
- ['Software','BRACKET · Gestión clínica','https://jmael.me/projects/bracket.html'],
- ['human.exe','003 — ruido.exe · Animación con código','https://www.tiktok.com/@human.exeai/video/7719035145965047046']
-];
-let activate=()=>{}, mode=0;
-const buttons=[...document.querySelectorAll('.controls button')];
-buttons.forEach((button,i)=>button.onclick=()=>{
- if(i===mode)return;
- mode=i;
- buttons.forEach((item,j)=>item.setAttribute('aria-pressed',String(j===i)));
- const [category,title,url]=projects[i];
- $('#category').textContent='Proyecto destacado / '+category;
- $('#project span').textContent=title;
- $('#project').href=url;
- $('.tag').textContent='0'+(i+1)+' / 03';
- activate(i);
-});
-async function mount(){
- const T=await import('https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js');
- const canvas=$('canvas'),stage=$('.stage'),pause=$('.pause');
- const renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'low-power'});
- const world=new T.Scene(),cam=new T.PerspectiveCamera(32,1,.1,50);
- cam.position.z=8;
- const group=new T.Group();world.add(group);
- const light=(color,intensity,x,y,z)=>{
- const sun=new T.DirectionalLight(color,intensity);sun.position.set(x,y,z);world.add(sun)};
- world.add(new T.HemisphereLight(0xfbfaff,0x837663,1.23));
- light(0xfff6dc,2.9,-4,7,3);light(0xd8e7ff,2.7,3,2,-4);light(0xff441c,.48,3,-2,2);
- let seed=42;const rand=()=>((seed=seed*16807%2147483647)/2147483647);
- const strata=[],N=9;
- const edge=(a,h)=>1+.125*Math.sin(3*a+.42*h)+.104*Math.cos(5*a+.8*h)+.045*Math.sin(7*a-.5*h)+.035*Math.cos(12*a)+.025*Math.sin(25*a+2*h);
- for(let i=0;i<N;i++){
- const h=(i-4)/4,r=(1-.47*Math.pow(Math.abs(h),2.65))*(1.31+.07*Math.sin(i));
- const shape=new T.Shape();
- for(let j=0;j<96;j++){
- const a=j*Math.PI/48,f=edge(a,h);
- const x=Math.cos(a)*r*f+.12*h,y=Math.sin(a)*r*.86*f;
- if(j)shape.lineTo(x,y);else shape.moveTo(x,y);
- }
- shape.closePath();
- const rock=new T.ExtrudeGeometry(shape,{depth:.142,bevelEnabled:true,bevelThickness:.022,bevelSize:.014,bevelSegments:1});
- rock.translate(0,0,-.071);rock.rotateX(-Math.PI/2);
- const cube=new T.BoxGeometry(2.4,.131,1.58);
- const bar=new T.CapsuleGeometry(.103,.33+(4-Math.abs(i-4))*.47,6,24);
- const rocks=rock.attributes.position,colors=[];
- for(let j=0;j<rocks.count;j+=3){
- const c=.49+.51*rand();
- for(let k=0;k<3;k++)colors.push(c,c,c);
- }
- rock.setAttribute('color',new T.Float32BufferAttribute(colors,3));
- const material=new T.MeshStandardMaterial({flatShading:true,roughness:.73,vertexColors:true});
- const mesh=new T.Mesh(rock,material);group.add(mesh);
- strata.push({mesh,material,forms:[rock,cube,bar]});
- }
- const reduced=matchMedia('(prefers-reduced-motion: reduce)');
- let stop=reduced.matches,visible=true,raf=0,prev=0,clock=0,yaw=0,drag=null,start=0,from=mode,to=mode;
- const poses=[
- i=>[.048*(i-4),.258*(i-4),0,0,.08*i,0],
- i=>[.096*(i-4),.281*(i-4),0,0,0,0],
- i=>[(i-4)*.295,0,0,0,0,0]
- ];
- function draw(time){
- raf=0;
- const dt=Math.min(.05,(time-prev)/1000);prev=time;
- if(!stop&&drag===null)clock+=dt;
- const elapsed=(time-start)/1000,finished=from===to||elapsed>1.11||stop;
- const p=finished?1:T.MathUtils.smootherstep(elapsed,0,1.11);
- const a=to===2?0:.38,b=from===2?0:.38;
- group.rotation.set(T.MathUtils.lerp(b,a,p)+.055*Math.sin(clock*.51),yaw+.28*Math.sin(clock*.47),-.10*(1-(to===2?p:from===2?1-p:0)));
- group.position.y=.065*Math.sin(clock*.92);
- for(let i=0;i<N;i++){
- const {mesh,forms,material}=strata[i];
- const q=finished?1:T.MathUtils.smootherstep(elapsed-i*.036,0,.80);
- const phase=q<.5?from:to,m=poses[from](i),n=poses[to](i);
- mesh.geometry=forms[phase];
- if(material.vertexColors!==(phase===0)){material.vertexColors=phase===0;material.needsUpdate=true}
- const hot=phase===2||i===4;
- material.color.set(hot?0xff3210:phase===1?0x43474c:0x404041);
- material.emissive.set(hot?0xac1303:0);
- const pos=m.map((v,j)=>T.MathUtils.lerp(v,n[j],q));
- mesh.position.set(...pos.slice(0,3));
- mesh.rotation.set(pos[3],pos[4]+Math.sin(Math.PI*q)*.55,pos[5]);
- mesh.scale.setScalar(.02+.98*Math.abs(2*q-1));
- }
- renderer.render(world,cam);
- if(finished)from=to;
- if(!stop&&visible&&!document.hidden)request();
- }
- function request(){if(!raf)raf=requestAnimationFrame(draw)}
- function resize(){
- const w=stage.clientWidth,h=stage.clientHeight;
- renderer.setPixelRatio(Math.min(devicePixelRatio,1.65));renderer.setSize(w,h,false);
- cam.aspect=w/h;cam.position.z=7.9/Math.min(1,cam.aspect);cam.updateProjectionMatrix();request();
- }
- new ResizeObserver(resize).observe(stage);
- new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible)request()}).observe(stage);
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)request()});
- activate=i=>{from=to;to=i;start=performance.now();yaw=0;request()};
- canvas.onpointerdown=e=>{drag=e.clientX;canvas.setPointerCapture(e.pointerId)};
- canvas.onpointermove=e=>{if(drag!==null){yaw+=(e.clientX-drag)*.009;drag=e.clientX;request()}};
- canvas.onlostpointercapture=()=>{drag=null};
- function playback(){
- pause.textContent=stop?'▷':'Ⅱ';pause.setAttribute('aria-label',stop?'Reanudar movimiento':'Pausar movimiento');request()
- }
- pause.onclick=()=>{stop=!stop;playback()};
- reduced.onchange=()=>{stop=reduced.matches;playback()};
- resize();cancelAnimationFrame(raf);draw(performance.now());$('.fallback').hidden=true;$('.fallback').style.display='none';
- pause.hidden=false;playback();
-}
-mount().catch(()=>{ $('.fallback').style.display='block'; });
+import('./sculpture.js').then(m=>m.sculpture(document.querySelector('#stage'))).catch(()=>document.querySelector('#stage').setAttribute('aria-label','Nudo metálico azul'));
 </script>
 </body>
 </html>
