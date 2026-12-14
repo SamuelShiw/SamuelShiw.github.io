@@ -85,8 +85,15 @@ jobs:
           assert len(audit.project_links) == len(set(audit.project_links)) >= 3
           assert all(Path(link).is_file() for link in audit.project_links)
           for text in ['BRACKET', 'EcoRegistro', 'Sobre mí', 'Hablemos',
-                       'PROYECTO ACADÉMICO', 'REPRESENTACIÓN CONCEPTUAL']:
+                       'PROYECTO ACADÉMICO']:
               assert text in html, f'Missing honest portfolio content: {text}'
+          bracket_cover = 'assets/casos/bracket/agenda.webp'
+          assert any(image.get('src') == bracket_cover for image in audit.imgs)
+          assert 'preview-bracket' not in html, 'Remove the conceptual BRACKET preview'
+          for path in ('proyectos/index.html', 'projects/bracket.html'):
+              project = Audit()
+              project.feed(Path(path).read_text(encoding='utf-8'))
+              assert any(image.get('src') == f'../{bracket_cover}' for image in project.imgs), path
           assert 'https://github.com/SamuelShiw/Software-Dental' not in html, \
                  'Do not expose private project source'
           assert 'class="empty-project"' not in html, 'Do not show empty projects'

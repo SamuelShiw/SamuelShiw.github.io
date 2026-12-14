@@ -43,13 +43,6 @@
   color: var(--muted);
 }
 .study-teaser { margin-top: .25rem; }
-.study-preview img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  background: var(--paper, #f1f1ee);
-}
 @media (max-width: 760px) {
   .case-flow { grid-template-columns: 1fr; }
 }
