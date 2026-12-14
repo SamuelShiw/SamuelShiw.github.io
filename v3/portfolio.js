@@ -48,8 +48,8 @@ const projects = [
     id:'jmael',name:'JMael.me',type:'Diseño y desarrollo web',status:'Proyecto personal',
     question:'¿Cómo se muestra el trabajo detrás de una interfaz?',
     context:'Quería que quien visite mi portafolio pueda pasar de una captura a una decisión de producto y, de ahí, al detalle técnico.',
-    decision:'Organicé los proyectos por casos, con capturas ampliables y una sección de cortos. La portada usa una curva tridimensional con reflejos calculados en tiempo real y una imagen de respaldo si el dispositivo no admite WebGL.',
-    stack:'HTML · CSS · JavaScript · Three.js · GLSL'
+    decision:'Organicé los proyectos por casos, con capturas ampliables y una sección de cortos. Modelé una laptop en Three.js y conecté el movimiento de su pantalla con el desplazamiento de la página. Al acercarse, la pantalla se convierte en la galería de proyectos.',
+    stack:'HTML · CSS · JavaScript · Three.js · GLSL · GSAP'
   }
 ];
 const films=[
@@ -192,7 +192,7 @@ const navLinks=[...document.querySelectorAll('nav a')];
 function mark(){
   $('header').classList.toggle('scrolled',scrollY>12);
   navLinks.forEach(link=>{
-    const rect=$(link.hash).getBoundingClientRect();
+    const rect=(link.hash==="#proyectos"?$("#work"):$(link.hash)).getBoundingClientRect();
     if(rect.top<=120&&rect.bottom>120)link.setAttribute('aria-current','location');
     else link.removeAttribute('aria-current');
   });
@@ -203,7 +203,7 @@ if('IntersectionObserver' in window&&!reduce.matches){
   const reveal=new IntersectionObserver(entries=>entries.forEach(entry=>{
     if(entry.isIntersecting){entry.target.classList.remove('wait');reveal.unobserve(entry.target)}
   }));
-  document.querySelectorAll('.bio>*,.movie,#archive,#rail,footer h2').forEach(el=>{
+  document.querySelectorAll('.bio>*,.movie,footer h2').forEach(el=>{
     el.classList.add('reveal','wait');reveal.observe(el);
   });
 }

@@ -9,7 +9,7 @@
 <title>J. Samuel — Diseño y desarrollo de software en Puno</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23274fff' d='M13 5h10L11 35H1zm14 0h10L25 35H15z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js"}}</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js","gsap":"https://cdn.jsdelivr.net/npm/gsap@3.15.1/index.js","gsap/ScrollTrigger":"https://cdn.jsdelivr.net/npm/gsap@3.15.1/ScrollTrigger.js"}}</script>
 </head>
 <body id="inicio">
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -25,23 +25,18 @@
 <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menú"><span></span><span></span></button>
 </div></header>
 <main>
-<section class="hero wrap" aria-label="Presentación">
+<div id="journey"><section class="hero" aria-label="Presentación">
 <div class="intro">
 <div class="place"><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0"/><circle cx="12" cy="10" r="2.6"/></svg>Puno, Perú</div>
 <h1>J. Samuel<span>.</span></h1>
 <p>Diseño y desarrollo software.<br><span>Experimento con 3D e IA.</span></p>
 <div class="actions"><a class="pill" href="#proyectos">Ver proyectos <svg class="down"><use href="#arrow"/></svg></a><a class="plain" href="#sobre-mi">Sobre mí <svg class="se"><use href="#arrow"/></svg></a></div>
 </div>
-<div class="studio">
-<div id="stage" role="img" aria-label="Nudo metálico en 3D. Gíralo arrastrando o con las flechas del teclado."><img src="media/knot.webp" alt="" fetchpriority="high"></div>
-<div class="palette" role="group" aria-label="Acabado de la escultura">
-<button aria-label="Cobalto" aria-pressed="true" data-tint=".03,.23,1"></button>
-<button aria-label="Titanio" aria-pressed="false" data-tint=".63,.66,.71"></button>
-<button aria-label="Cobre" aria-pressed="false" data-tint="1,.35,.09"></button>
-<button id="pause" aria-label="Pausar giro"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3"/></svg><svg><use href="#play"/></svg></button>
-</div></div>
-</section>
-<section id="proyectos" class="white section">
+<div id="stage" aria-hidden="true"><img src="media/laptop.webp" fetchpriority="high" alt=""><div class="penumbra"></div></div>
+<a class="hint" href="#proyectos"><svg class="down"><use href="#arrow"/></svg>Desliza para explorar</a>
+</section></div>
+<div id="proyectos" tabindex="-1"></div>
+<section id="work" aria-label="Proyectos" class="white section">
 <div class="wrap">
 <div class="line"><h2>Proyectos<span>.</span></h2>
 <div class="line arrows"><button class="round" aria-label="Proyecto anterior" id="prev"><svg class="left"><use href="#arrow"/></svg></button><button class="round" aria-label="Proyecto siguiente" id="next"><svg><use href="#arrow"/></svg></button></div></div>
@@ -75,7 +70,9 @@
 <dialog id="detail" aria-labelledby="name"><button class="round dismiss" aria-label="Cerrar"><svg><use href="#close"/></svg></button><div id="inside"></div></dialog>
 <script src="portfolio.js"></script>
 <script type="module">
-import('./sculpture.js').then(m=>m.sculpture(document.querySelector('#stage'))).catch(()=>document.querySelector('#stage').setAttribute('aria-label','Nudo metálico azul'));
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  import('./laptop.js').then(m=>m.laptop()).catch(()=>document.documentElement.classList.remove('cinematic'));
+}
 </script>
 </body>
 </html>
