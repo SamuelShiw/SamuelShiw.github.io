@@ -22,11 +22,6 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="J. Samuel, desarrollador de software y aplicaciones web en Puno, Perú.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../assets/lenis-1.3.29.css">
-  <link rel="stylesheet" href="../creative-portfolio.css?v=20261127y">
-  <script src="../assets/lenis-1.3.29.min.js" defer></script>
-  <script src="../creative-portfolio.js?v=20261127y" defer></script>
-  <link rel="stylesheet" href="../assets/casos/casos.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -74,88 +69,45 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="../studio/bracket.css">
+  <script src="../studio/bracket.js" defer></script>
+<link rel="stylesheet" href="../studio/fichas.css">
 </head>
-<body class="case-page">
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-  <header class="site-header" id="inicio">
-    <div class="shell header-inner">
-      <a class="brand" href="../" aria-label="JMael, inicio">jmael<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-primary" hidden>Menú</button>
-      <nav class="site-nav" id="nav-primary" aria-label="Navegación principal">
-        <a href="../proyectos/" class="case-nav-current" aria-current="location"><span class="nav-label">Proyectos</span></a>
-        <a href="../sobre-mi/" data-menu-section="#perfil"><span class="nav-label">Sobre mí</span></a>
-        <a href="../contacto/" data-menu-section="#contacto"><span class="nav-label">Contacto</span></a>
-      </nav>
-    </div>
-  </header>
-  <main id="contenido">
-    <section class="shell case-header" aria-labelledby="case-title">
-      <a class="case-back" href="../proyectos/"><span aria-hidden="true">←</span> Proyectos</a>
-      <h1 id="case-title">Lithos V3</h1>
-      <p class="case-subtitle">Costos y operación minera.</p>
-      <p class="case-study-notice">Demostración técnica local</p>
-      <dl class="case-facts">
-        <div><dt>Contexto</dt><dd>Proyecto técnico</dd></div>
-        <div><dt>Rol</dt><dd>Desarrollador Full Stack</dd></div>
-        <div><dt>Tecnologías</dt><dd>Python, Streamlit, pandas y SDK de Supabase</dd></div>
-      </dl>
-    </section>
-    <div class="shell case-media case-study-media">
-      <figure><img src="../assets/casos/lithos21-indicadores.webp" alt="Producción, eficiencia y costos unitarios con seis eventos sintéticos." width="1440" height="900" fetchpriority="high" decoding="async">
-      <figcaption>Producción, eficiencia y costos unitarios con seis eventos sintéticos.</figcaption></figure>
-    </div>
-    <section class="shell case-story case-chapter" aria-labelledby="problema">
-      <h2 id="problema">El problema</h2><div><p>Cruzar labores, guardias, producción física y consumos para entender cuánto cuesta la operación y cómo cambia por periodo.</p></div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="solucion">
-      <h2 id="solucion">La solución</h2><div><p>La pantalla de indicadores une eventos, resultados físicos y consumos. Valoriza cantidades al precio histórico y calcula el costo por tonelada y metro, con filtros de fecha, guardia y labor.</p></div>
-    </section>
-    <div class="shell case-media case-study-media">
-      <figure><img src="../assets/casos/lithos21-costos.webp" alt="Distribución por tipo de recurso y costo total con los datos de demostración." width="1440" height="900" loading="lazy" decoding="async">
-      <figcaption>Distribución por tipo de recurso y costo total con los datos de demostración.</figcaption></figure>
-    </div>
-    <section class="shell case-story case-chapter" aria-labelledby="aporte">
-      <h2 id="aporte">Autoría y responsabilidad</h2>
-      <div>
-        <p><strong>Autoría:</strong> Desarrollo individual.</p>
-        <p><strong>Responsabilidad:</strong> Desarrollo integral del producto, según el alcance verificable de este proyecto.</p>
-        <p>Diseñé el flujo de registro y consulta de labores, guardias, producción y consumos. Implementé el tablero en Streamlit, la capa de consultas mediante el SDK de Supabase y el cálculo de indicadores y costos unitarios. Validé esos cálculos con datos sintéticos.</p>
-        <p class="case-study-notice">Usé herramientas de programación asistida por IA como apoyo. Asumí la dirección técnica, las decisiones de ingeniería y la responsabilidad por el resultado.</p>
-      </div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="validacion">
-      <h2 id="validacion">Validación</h2><div><p>Con seis eventos sintéticos, la aplicación mostró 210 t, 42 m y S/ 1.050 de costo. Los cocientes verificados fueron S/ 5 por tonelada y S/ 25 por metro.</p>
-<p class="case-study-notice">El SDK consultó un sustituto local de PostgREST y la sesión se configuró en el laboratorio. El servicio alojado, sus permisos y las escrituras quedan pendientes.</p>
-  <a class="inline-link" href="https://github.com/SamuelShiw/lithos-v3" target="_blank" rel="noopener noreferrer">Ver repositorio público <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-  </main>
-  <footer class="case-footer">
-    <div class="shell case-footer-inner">
-      <a href="bracket.html">← BRACKET</a>
-      <a href="ptf-110.html"><span>Siguiente proyecto</span><strong>PTF-110 ↗</strong></a>
-    </div>
-  </footer>
-  <button class="quick-menu round-control" type="button" aria-label="Menú" aria-haspopup="dialog" aria-controls="quick-drawer" hidden><span class="round-surface" aria-hidden="true"></span><span class="round-label round-menu-icon" aria-hidden="true"></span></button>
-  <dialog class="quick-drawer" id="quick-drawer" aria-label="Menú" data-lenis-prevent>
-    <div class="drawer-top">
-      <h2>Navegación</h2>
-      <form method="dialog">
-        <button class="drawer-close round-control" type="submit" aria-label="Cerrar menú"><span class="round-surface" aria-hidden="true"></span><span class="round-label drawer-close-icon" aria-hidden="true"></span></button>
-      </form>
-    </div>
-    <nav class="drawer-list" aria-label="Navegación rápida">
-      <a href="../#inicio">Inicio</a>
-      <a href="../proyectos/" data-menu-section="#proyectos" aria-current="location">Proyectos</a>
-      <a href="../sobre-mi/" data-menu-section="#perfil">Sobre mí</a>
-      <a href="../contacto/" data-menu-section="#contacto">Contacto</a>
-    </nav>
-    <div class="drawer-social">
-      <h3>Enlaces</h3>
-      <a href="https://github.com/SamuelShiw" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://www.linkedin.com/in/j-samuell/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    </div>
-  </dialog>
-  <div class="section-wipe" aria-hidden="true" hidden></div>
-</body>
-</html>
+<body id="inicio" class="lithos-v3">
+<a href="#contenido" class="skip">Saltar al contenido</a>
+<header><nav id="nav-primary" class="wrap"><a href="../" aria-label="JMael, inicio"><img src="../studio/JMael-Claro.svg" width="130" height="27" alt="JMael"></a><a href="../#proyectos">Proyectos</a><a class="btn" href="../#contacto">Hablemos <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a></nav></header>
+<main id="contenido">
+<section class="wrap hero">
+<div><small class="label">Operación minera</small><h1 id="case-title">Lithos V3<span>.</span></h1><p>Un tablero para comparar lo que produce cada guardia con el costo de los recursos que consume.</p>
+<a class="btn" href="#producto">Explorar el proyecto <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(90 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+</div>
+<a class="cover" href="#producto" aria-label="Explorar Lithos V3"><img class="desktop" src="../assets/casos/lithos21-indicadores.webp" alt="Avance de la guardia" fetchpriority="high"></a></section>
+<dl class="wrap facts"><div><dt>Estado</dt><dd>Demostración local</dd></div><div><dt>Mi rol</dt><dd>Desarrollo full stack</dd></div><div><dt>Contexto</dt><dd>Minería</dd></div><div><dt>Material</dt><dd>Seis eventos sintéticos</dd></div></dl>
+<section class="wrap story" id="story-title"><h2 id="problema">¿Cuánto cuesta avanzar un metro<span>?</span></h2><div id="solucion"><p>Una guardia puede gastar más que otra y aun así tener un costo por metro menor. Para saberlo hay que mirar el avance junto al consumo.</p><p>Uní los registros de producción y recursos por labor y guardia. Para comparar periodos, cada consumo conserva el precio que tenía cuando se registró.</p></div></section>
+<section class="tour" id="producto"><div class="wrap">
+<div class="line"><h2>De la producción al costo<span>.</span></h2><div class="controls" hidden><button aria-label="Vista anterior"><svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(180 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></button><button aria-label="Siguiente vista"><svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(0 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></button></div></div>
+<p>Explora los resultados de la demostración local.</p>
+<nav class="tabs" aria-label="Vistas del proyecto"></nav>
+<div class="slides" aria-live="polite">
+<figure id="vista-1" class="" data-tab="Producción">
+<a class="shot" href="../assets/casos/lithos21-indicadores.webp" aria-label="Ampliar Producción"><img src="../assets/casos/lithos21-indicadores.webp" alt="Avance de la guardia · Lithos V3" loading="lazy"><span>Ampliar <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></span></a>
+<figcaption><small>01 / 02 · Producción</small><h3>Avance de la guardia</h3><p>Los filtros por fecha, labor y guardia acotan el análisis. Los seis eventos de prueba suman 210 toneladas y 42 metros de avance.</p></figcaption></figure>
+<figure id="vista-2" class="" data-tab="Costos">
+<a class="shot" href="../assets/casos/lithos21-costos.webp" aria-label="Ampliar Costos"><img src="../assets/casos/lithos21-costos.webp" alt="Dos formas de medir · Lithos V3" loading="lazy"><span>Ampliar <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></span></a>
+<figcaption><small>02 / 02 · Costos</small><h3>Dos formas de medir</h3><p>El costo de S/ 1 050 equivale a S/ 5 por tonelada o S/ 25 por metro. El desglose permite revisar cuánto aporta cada tipo de recurso.</p></figcaption></figure>
+</div></div></section>
+<section class="wrap tech" id="arquitectura"><small class="label">Ficha técnica</small><h2>Cálculo de indicadores<span>.</span></h2><div class="layers"><article><small>01 / Interfaz</small><h3>Streamlit</h3><p>Organiza los filtros y presenta la producción física junto a los consumos.</p></article>
+<article><small>02 / Lógica</small><h3>Python y pandas</h3><p>Cruzan los eventos y calculan costos unitarios a partir de los precios históricos.</p></article>
+<article><small>03 / Datos</small><h3>SDK de Supabase</h3><p>Consulta los registros de la operación. La demostración usa un servicio local que simula PostgREST.</p></article>
+</div><details id="aporte"><summary>Mi aporte al proyecto</summary><p>Diseñé el registro de labores y guardias, desarrollé las consultas y construí el tablero y sus cálculos.</p><p>Desarrollé el proyecto de forma individual con apoyo de herramientas de programación asistida por IA y asumí la responsabilidad técnica.</p></details>
+<details id="validacion" open><summary>¿Cómo lo validé?</summary><p>Verifiqué los dos costos unitarios con los seis eventos sintéticos y una sesión de laboratorio. Quedan pendientes las pruebas de escritura y permisos en el servicio alojado.</p></details>
+<a class="repo" href="https://github.com/SamuelShiw/lithos-v3" target="_blank" rel="noopener noreferrer">Ver repositorio <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a></section><section class="end"><div class="wrap"><h2>¿Qué cifra necesitas al cierre de la guardia<span>?</span></h2><p>Cuéntame qué reportes comparas hoy y qué decisión depende de ellos.</p>
+<a class="btn" href="../#contacto">Hablar con Samuel <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+</div></section>
+</main>
+<footer class="wrap line"><a href="../#proyectos"><svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(180 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg> Proyectos</a><a href="helpmetechbot.html">Siguiente · HelpMeTechBot <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(0 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+<div class="tools"><strong id="viewer-title">Vista</strong><button id="zoom" aria-pressed="false">Ampliar</button><form method="dialog"><button autofocus>Cerrar</button></form></div>
+<div class="viewport" tabindex="0" role="region" aria-label="Vista ampliable"><img alt="Detalle del sistema"></div>
+</dialog>
+</body></html>

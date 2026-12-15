@@ -1,0 +1,31 @@
+.lithos-v3{--light:#efe2ff;--tone:#9663e3}
+.helpmetechbot{--light:#daeaff;--tone:#4573ee}
+.ptf-110{--light:#fff4c8;--tone:#eda328}
+.ecoregistro{--light:#e4ffea;--tone:#38ae90}
+.sistema-contable-constructora{--light:#ebecff;--tone:#8495c6}
+.jmael{--light:#fff6df;--tone:#ffa784}
+.cover{background:radial-gradient(ellipse at 18% 0,var(--light),transparent 80%),var(--tone)}
+.shot{background:color-mix(in srgb,var(--light) 44%,#f6f6f5)}
+.cover .desktop{left:9%;top:14%}
+.helpmetechbot .phone{height:62%;object-fit:cover;object-position:top}
+.ecoregistro .cover img{width:29%;top:7%;border-radius:14%/7%;height:auto}
+.ecoregistro .desktop{left:19%}
+.ecoregistro .phone{right:19%;top:11%}
+.jmael .cover .desktop{border:0;box-shadow:none;filter:drop-shadow(0 22px 16px #95381040)}
+.vertical .shot img{width:28%}
+.long .shot img{width:15%}
+.asset .shot img{width:65%;box-shadow:none}
+.repo{display:inline-block;margin:24px 22px 0 0;border-bottom:1px solid currentColor;padding:8px 0}
+.repo:hover{color:#ad340c}
+.helpmetechbot h1{font-size:min(5.25vw,79px)}
+.ecoregistro h1{font-size:min(6.65vw,99px)}
+.sistema-contable-constructora h1{font-size:min(7.7vw,110px)}
+.shot{min-width:0;width:100%}
+@media(max-width:760px){
+.helpmetechbot h1{font-size:12vw}
+.ecoregistro h1{font-size:15vw}
+.sistema-contable-constructora h1{font-size:14vw}
+footer.line{font-size:12px}
+.tour h2{font-size:clamp(25px,7.3vw,40px)}
+}
+.long .shot img{width:30%;height:90%;position:absolute;object-fit:cover;object-position:top}

@@ -22,11 +22,6 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="J. Samuel, desarrollador de software y aplicaciones web en Puno, Perú.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../assets/lenis-1.3.29.css">
-  <link rel="stylesheet" href="../creative-portfolio.css?v=20261127y">
-  <script src="../assets/lenis-1.3.29.min.js" defer></script>
-  <script src="../creative-portfolio.js?v=20261127y" defer></script>
-  <link rel="stylesheet" href="../assets/casos/casos.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -74,110 +69,45 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="../studio/bracket.css">
+  <script src="../studio/bracket.js" defer></script>
+<link rel="stylesheet" href="../studio/fichas.css">
 </head>
-<body class="case-page">
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-  <header class="site-header" id="inicio">
-    <div class="shell header-inner">
-      <a class="brand" href="../" aria-label="JMael, inicio">jmael<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-primary" hidden>Menú</button>
-      <nav class="site-nav" id="nav-primary" aria-label="Navegación principal">
-        <a href="../proyectos/" class="case-nav-current" aria-current="location"><span class="nav-label">Proyectos</span></a>
-        <a href="../sobre-mi/" data-menu-section="#perfil"><span class="nav-label">Sobre mí</span></a>
-        <a href="../contacto/" data-menu-section="#contacto"><span class="nav-label">Contacto</span></a>
-      </nav>
-    </div>
-  </header>
-  <main id="contenido">
-    <section class="shell case-header" aria-labelledby="case-title">
-      <a class="case-back" href="../proyectos/"><span aria-hidden="true">←</span> Proyectos</a>
-      <h1 id="case-title">HelpMeTechBot</h1>
-      <p class="case-subtitle">Asistente que interpreta consultas de soporte técnico en español.</p>
-      <p class="case-study-notice">Prototipo académico funcional · Integración con Azure verificada</p>
-      <dl class="case-facts">
-        <div><dt>Rol</dt><dd>Desarrollador Full Stack</dd></div>
-        <div><dt>Contexto</dt><dd>Ingeniería de Software con IA · SENATI</dd></div>
-        <div><dt>Tecnologías</dt><dd>React, TypeScript, Express, Azure AI Language</dd></div>
-      </dl>
-    </section>
-    <div class="shell case-media case-study-media">
-      <figure>
-        <img src="../assets/casos/help-conversacion.webp" width="1440" height="900" fetchpriority="high" decoding="async" alt="Conversación sobre reiniciar un teléfono y análisis real de Azure">
-        <figcaption>La interfaz muestra la guía junto con la intención, la confianza y las entidades devueltas por Azure.</figcaption>
-      </figure>
-    </div>
-    <section class="shell case-story case-chapter" aria-labelledby="help-problema">
-      <h2 id="help-problema">El problema</h2>
-      <div>
-        <p>Las consultas de soporte llegan en lenguaje cotidiano. El asistente tiene que distinguir entre una solicitud de reinicio, una actualización y una incidencia, incluso cuando el usuario menciona equipos o programas distintos.</p>
-      </div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="help-solucion">
-      <h2 id="help-solucion">La solución</h2>
-      <div>
-        <p>El chat entrega el texto a Express. Azure AI Language CLU identifica intención y entidades, y las reglas del servidor deciden si conviene mostrar una guía, pedir aclaración o crear un ticket temporal.</p>
-      </div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="help-producto">
-      <h2 id="help-producto">El producto</h2>
-      <div>
-        <p>El panel lateral explica cómo se interpretó la consulta. La confianza corresponde a esa predicción. En una incidencia, las entidades detectadas ayudan a resumir el equipo y el problema.</p>
-      </div>
-    </section>
-    <div class="shell case-media case-study-media">
-      <figure class="case-mobile">
-        <img src="../assets/casos/help-movil.webp" width="390" height="1604" loading="lazy" decoding="async" alt="Chat y análisis de una actualización de software en vista móvil">
-        <figcaption>La conversación y el panel de análisis se apilan en móvil.</figcaption>
-      </figure>
-    </div>
-    <section class="shell case-story case-chapter" aria-labelledby="help-arquitectura">
-      <h2 id="help-arquitectura">Arquitectura</h2>
-      <div>
-        <ol class="case-flow" aria-label="Recorrido de una consulta"><li><strong>React</strong><span>Envía la consulta y presenta el resultado.</span></li><li><strong>Express + Zod</strong><span>Valida datos, aplica reglas y maneja errores.</span></li><li><strong>Azure AI Language</strong><span>Devuelve intención, confianza y entidades.</span></li></ol><p>El servidor conserva la credencial y valida el contrato de Azure. Un umbral de confianza permite pedir aclaraciones y los errores del servicio se traducen a mensajes de la aplicación.</p>
-      </div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="help-aporte">
-      <h2 id="help-aporte">Autoría y responsabilidad</h2>
-      <div>
-        <p><strong>Autoría:</strong> Desarrollo individual.</p>
-        <p><strong>Responsabilidad:</strong> Desarrollo integral del producto, según el alcance verificable de este proyecto.</p>
-        <p>Diseñé el flujo conversacional, desarrollé la interfaz y el backend e integré Azure AI Language CLU. Implementé la validación del contrato, las reglas de atención por intención y confianza, el manejo de errores y los tickets temporales. Documenté la ejecución y preparé pruebas locales y consultas de verificación con Azure.</p>
-        <p class="case-study-notice">Usé herramientas de programación asistida por IA como apoyo. Asumí la dirección técnica, las decisiones de ingeniería y la responsabilidad por el resultado.</p>
-      </div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="help-validacion">
-      <h2 id="help-validacion">Validación</h2>
-      <div>
-        <p>Pasaron la compilación, el lint y 18 pruebas locales. Azure CLU clasificó correctamente las ocho consultas sintéticas de la prueba de integración.</p><p>La prueba cubre esas consultas. La novedad de las expresiones respecto del entrenamiento queda pendiente de cotejo.</p>
-      </div>
-    </section>
-  </main>
-  <footer class="case-footer">
-    <div class="shell case-footer-inner">
-      <a href="sistema-contable-constructora.html">← Sistema contable para constructora</a>
-      <a href="ecoregistro.html"><span>Siguiente proyecto</span><strong>EcoRegistro ↗</strong></a>
-    </div>
-  </footer>
-  <button class="quick-menu round-control" type="button" aria-label="Menú" aria-haspopup="dialog" aria-controls="quick-drawer" hidden><span class="round-surface" aria-hidden="true"></span><span class="round-label round-menu-icon" aria-hidden="true"></span></button>
-  <dialog class="quick-drawer" id="quick-drawer" aria-label="Menú" data-lenis-prevent>
-    <div class="drawer-top">
-      <h2>Navegación</h2>
-      <form method="dialog">
-        <button class="drawer-close round-control" type="submit" aria-label="Cerrar menú"><span class="round-surface" aria-hidden="true"></span><span class="round-label drawer-close-icon" aria-hidden="true"></span></button>
-      </form>
-    </div>
-    <nav class="drawer-list" aria-label="Navegación rápida">
-      <a href="../#inicio">Inicio</a>
-      <a href="../proyectos/" data-menu-section="#proyectos" aria-current="location">Proyectos</a>
-      <a href="../sobre-mi/" data-menu-section="#perfil">Sobre mí</a>
-      <a href="../contacto/" data-menu-section="#contacto">Contacto</a>
-    </nav>
-    <div class="drawer-social">
-      <h3>Enlaces</h3>
-      <a href="https://github.com/SamuelShiw" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://www.linkedin.com/in/j-samuell/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    </div>
-  </dialog>
-  <div class="section-wipe" aria-hidden="true" hidden></div>
-</body>
-</html>
+<body id="inicio" class="helpmetechbot">
+<a href="#contenido" class="skip">Saltar al contenido</a>
+<header><nav id="nav-primary" class="wrap"><a href="../" aria-label="JMael, inicio"><img src="../studio/JMael-Claro.svg" width="130" height="27" alt="JMael"></a><a href="../#proyectos">Proyectos</a><a class="btn" href="../#contacto">Hablemos <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a></nav></header>
+<main id="contenido">
+<section class="wrap hero">
+<div><small class="label">Soporte técnico con IA</small><h1 id="case-title">HelpMeTechBot<span>.</span></h1><p>Un asistente en español que interpreta la consulta y decide si mostrar una guía, pedir más datos o abrir un ticket temporal.</p>
+<a class="btn" href="#help-producto">Explorar el proyecto <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(90 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+</div>
+<a class="cover" href="#help-producto" aria-label="Explorar HelpMeTechBot"><img class="desktop" src="../assets/casos/help-conversacion.webp" alt="Una guía de reinicio" fetchpriority="high"><img class="phone" src="../assets/casos/help-movil.webp" alt="Una actualización" fetchpriority="high"></a></section>
+<dl class="wrap facts"><div><dt>Estado</dt><dd>Prototipo funcional</dd></div><div><dt>Mi rol</dt><dd>Desarrollo full stack</dd></div><div><dt>Contexto</dt><dd>SENATI</dd></div><div><dt>Validación</dt><dd>Integración con Azure</dd></div></dl>
+<section class="wrap story" id="story-title"><h2 id="help-problema">¿Quieres reiniciar el equipo o se reinicia solo<span>?</span></h2><div id="help-solucion"><p>Las dos consultas usan el mismo verbo. Una persona busca instrucciones y la otra quiere reportar una falla.</p><p>Diseñé un chat que identifica la intención y qué equipo o programa se menciona. Si la predicción es poco segura, el asistente pide una aclaración.</p></div></section>
+<section class="tour" id="help-producto"><div class="wrap">
+<div class="line"><h2>El chat por dentro<span>.</span></h2><div class="controls" hidden><button aria-label="Vista anterior"><svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(180 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></button><button aria-label="Siguiente vista"><svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(0 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></button></div></div>
+<p>Compara la conversación y su análisis en dos pantallas.</p>
+<nav class="tabs" aria-label="Vistas del proyecto"></nav>
+<div class="slides" aria-live="polite">
+<figure id="vista-1" class="" data-tab="Escritorio">
+<a class="shot" href="../assets/casos/help-conversacion.webp" aria-label="Ampliar Escritorio"><img src="../assets/casos/help-conversacion.webp" alt="Una guía de reinicio · HelpMeTechBot" loading="lazy"><span>Ampliar <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></span></a>
+<figcaption><small>01 / 02 · Escritorio</small><h3>Una guía de reinicio</h3><p>Junto a las instrucciones aparece la interpretación de Azure. El valor de confianza corresponde a esa consulta concreta.</p></figcaption></figure>
+<figure id="vista-2" class="long" data-tab="Móvil">
+<a class="shot" href="../assets/casos/help-movil.webp" aria-label="Ampliar Móvil"><img src="../assets/casos/help-movil.webp" alt="Una actualización · HelpMeTechBot" loading="lazy"><span>Ampliar <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></span></a>
+<figcaption><small>02 / 02 · Móvil</small><h3>Una actualización</h3><p>En el teléfono, la conversación y el análisis se leen uno debajo del otro. Amplía la imagen para revisar la respuesta completa.</p></figcaption></figure>
+</div></div></section>
+<section class="wrap tech" id="help-arquitectura"><small class="label">Ficha técnica</small><h2>De la pregunta a la respuesta<span>.</span></h2><div class="layers"><article><small>01 / Interfaz</small><h3>React y TypeScript</h3><p>El chat envía la pregunta y presenta la guía junto al análisis.</p></article>
+<article><small>02 / Lógica</small><h3>Express y Zod</h3><p>El servidor protege la credencial, valida la respuesta y aplica las reglas para decidir el siguiente paso.</p></article>
+<article><small>03 / Datos</small><h3>Azure AI Language</h3><p>El modelo CLU identifica la intención y extrae las entidades de la consulta.</p></article>
+</div><details id="help-aporte"><summary>Mi aporte al proyecto</summary><p>Diseñé el flujo conversacional, desarrollé el cliente y el servidor e integré Azure AI Language. Añadí reglas para el manejo de errores y la creación de tickets temporales.</p><p>Desarrollé el proyecto de forma individual con apoyo de herramientas de programación asistida por IA y asumí la responsabilidad técnica.</p></details>
+<details id="help-validacion" open><summary>¿Cómo lo validé?</summary><p>Pasaron 18 pruebas locales, la compilación y la revisión de código. Azure clasificó correctamente las ocho consultas sintéticas de integración. Queda por comprobar si esas expresiones eran nuevas para el modelo.</p></details>
+</section><section class="end"><div class="wrap"><h2>¿Qué consulta recibe tu equipo todos los días<span>?</span></h2><p>Cuéntame qué preguntas se repiten y cuándo debe intervenir una persona.</p>
+<a class="btn" href="../#contacto">Hablar con Samuel <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+</div></section>
+</main>
+<footer class="wrap line"><a href="../#proyectos"><svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(180 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg> Proyectos</a><a href="ptf-110.html">Siguiente · PTF-110 <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(0 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+<div class="tools"><strong id="viewer-title">Vista</strong><button id="zoom" aria-pressed="false">Ampliar</button><form method="dialog"><button autofocus>Cerrar</button></form></div>
+<div class="viewport" tabindex="0" role="region" aria-label="Vista ampliable"><img alt="Detalle del sistema"></div>
+</dialog>
+</body></html>

@@ -22,11 +22,6 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="J. Samuel, desarrollador de software y aplicaciones web en Puno, Perú.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../assets/lenis-1.3.29.css">
-  <link rel="stylesheet" href="../creative-portfolio.css?v=20261127y">
-  <script src="../assets/lenis-1.3.29.min.js" defer></script>
-  <script src="../creative-portfolio.js?v=20261127y" defer></script>
-  <link rel="stylesheet" href="../assets/casos/casos.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -74,79 +69,45 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="../studio/bracket.css">
+  <script src="../studio/bracket.js" defer></script>
+<link rel="stylesheet" href="../studio/fichas.css">
 </head>
-<body class="case-page">
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-  <header class="site-header" id="inicio">
-    <div class="shell header-inner">
-      <a class="brand" href="../" aria-label="JMael, inicio">jmael<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-primary" hidden>Menú</button>
-      <nav class="site-nav" id="nav-primary" aria-label="Navegación principal">
-        <a href="../proyectos/" class="case-nav-current" aria-current="location"><span class="nav-label">Proyectos</span></a>
-        <a href="../sobre-mi/" data-menu-section="#perfil"><span class="nav-label">Sobre mí</span></a>
-        <a href="../contacto/" data-menu-section="#contacto"><span class="nav-label">Contacto</span></a>
-      </nav>
-    </div>
-  </header>
-  <main id="contenido">
-    <section class="shell case-header" aria-labelledby="case-title">
-      <a class="case-back" href="../proyectos/"><span aria-hidden="true">←</span> Proyectos</a>
-      <h1 id="case-title">PTF-110</h1>
-      <p class="case-subtitle">Lectura de reportes Excel.</p>
-      <p class="case-study-notice">Herramienta local demostrada</p>
-      <dl class="case-facts">
-        <div><dt>Contexto</dt><dd>Herramienta operativa</dd></div>
-        <div><dt>Rol</dt><dd>Desarrollador Full Stack</dd></div>
-        <div><dt>Tecnologías</dt><dd>React, TypeScript, SheetJS, ECharts y Vitest</dd></div>
-      </dl>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="problema">
-      <h2 id="problema">El problema</h2><div><p>Los reportes de turnos llegaban en Excel y resultaba laborioso contrastar perforación, horómetros y labores antes de revisar indicadores.</p></div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="solucion">
-      <h2 id="solucion">La solución</h2><div><p>El navegador lee archivos .xlsx y .xls a través de SheetJS. Cruza Base_Diaria con Labores, normaliza fechas y números y señala duplicados, diferencias de horómetro y discrepancias de fórmula. Presenta indicadores, filtros y detalle de turnos.</p></div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="aporte">
-      <h2 id="aporte">Autoría y responsabilidad</h2>
-      <div>
-        <p><strong>Autoría:</strong> Desarrollo individual.</p>
-        <p><strong>Responsabilidad:</strong> Desarrollo integral del producto, según el alcance verificable de este proyecto.</p>
-        <p>Definí el flujo de importación y revisión de reportes de turnos. Diseñé el tablero e implementé en el navegador la lectura de Excel, la normalización, las reglas de calidad, los indicadores y sus filtros. Probé la importación con un Excel sintético y verifiqué la detección de una fila por revisar.</p>
-        <p class="case-study-notice">Usé herramientas de programación asistida por IA como apoyo. Asumí la dirección técnica, las decisiones de ingeniería y la responsabilidad por el resultado.</p>
-      </div>
-    </section>
-    <section class="shell case-story case-chapter" aria-labelledby="validacion">
-      <h2 id="validacion">Validación</h2><div><p>Importé 12 registros sintéticos. La pantalla mostró 186 taladros, 566,9 m y una fila por revisar. Build correcto y las 10 pruebas enfocadas de privacidad pasaron.</p>
-<p class="case-study-notice">La comprobación del Excel se realizó con un archivo sintético.</p>
+<body id="inicio" class="ptf-110">
+<a href="#contenido" class="skip">Saltar al contenido</a>
+<header><nav id="nav-primary" class="wrap"><a href="../" aria-label="JMael, inicio"><img src="../studio/JMael-Claro.svg" width="130" height="27" alt="JMael"></a><a href="../#proyectos">Proyectos</a><a class="btn" href="../#contacto">Hablemos <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a></nav></header>
+<main id="contenido">
+<section class="wrap hero">
+<div><small class="label">Control de turnos mineros</small><h1 id="case-title">PTF-110<span>.</span></h1><p>Una herramienta que lee partes de perforación en Excel y señala qué registros conviene revisar antes de cerrar el turno.</p>
+<a class="btn" href="#producto">Explorar el proyecto <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(90 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
 </div>
-    </section>
-  </main>
-  <footer class="case-footer">
-    <div class="shell case-footer-inner">
-      <a href="lithos-v3.html">← Lithos V3</a>
-      <a href="sistema-contable-constructora.html"><span>Siguiente proyecto</span><strong>Sistema contable para constructora ↗</strong></a>
-    </div>
-  </footer>
-  <button class="quick-menu round-control" type="button" aria-label="Menú" aria-haspopup="dialog" aria-controls="quick-drawer" hidden><span class="round-surface" aria-hidden="true"></span><span class="round-label round-menu-icon" aria-hidden="true"></span></button>
-  <dialog class="quick-drawer" id="quick-drawer" aria-label="Menú" data-lenis-prevent>
-    <div class="drawer-top">
-      <h2>Navegación</h2>
-      <form method="dialog">
-        <button class="drawer-close round-control" type="submit" aria-label="Cerrar menú"><span class="round-surface" aria-hidden="true"></span><span class="round-label drawer-close-icon" aria-hidden="true"></span></button>
-      </form>
-    </div>
-    <nav class="drawer-list" aria-label="Navegación rápida">
-      <a href="../#inicio">Inicio</a>
-      <a href="../proyectos/" data-menu-section="#proyectos" aria-current="location">Proyectos</a>
-      <a href="../sobre-mi/" data-menu-section="#perfil">Sobre mí</a>
-      <a href="../contacto/" data-menu-section="#contacto">Contacto</a>
-    </nav>
-    <div class="drawer-social">
-      <h3>Enlaces</h3>
-      <a href="https://github.com/SamuelShiw" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://www.linkedin.com/in/j-samuell/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    </div>
-  </dialog>
-  <div class="section-wipe" aria-hidden="true" hidden></div>
-</body>
-</html>
+<a class="cover" href="#producto" aria-label="Explorar PTF-110"><img class="desktop" src="../studio/figuras/turnos.svg" alt="Dos hojas, un resumen" fetchpriority="high"></a></section>
+<dl class="wrap facts"><div><dt>Estado</dt><dd>Herramienta local</dd></div><div><dt>Mi rol</dt><dd>Desarrollo full stack</dd></div><div><dt>Contexto</dt><dd>Perforación</dd></div><div><dt>Material</dt><dd>Excel sintético</dd></div></dl>
+<section class="wrap story" id="story-title"><h2 id="problema">¿Cuadran las horas de máquina<span>?</span></h2><div id="solucion"><p>Antes de usar los totales de un turno había que contrastar a mano las lecturas de los horómetros, las labores y los registros diarios.</p><p>Automaticé el cruce de las hojas Base_Diaria y Labores en el navegador. Cada diferencia se puede revisar en el turno de origen.</p></div></section>
+<section class="tour" id="producto"><div class="wrap">
+<div class="line"><h2>Del Excel al turno<span>.</span></h2><div class="controls" hidden><button aria-label="Vista anterior"><svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(180 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></button><button aria-label="Siguiente vista"><svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(0 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></button></div></div>
+<p>Ilustraciones del proceso con los resultados de una prueba sintética.</p>
+<nav class="tabs" aria-label="Vistas del proyecto"></nav>
+<div class="slides" aria-live="polite">
+<figure id="vista-1" class="" data-tab="Importación">
+<a class="shot" href="../studio/figuras/turnos.svg" aria-label="Ampliar Importación"><img src="../studio/figuras/turnos.svg" alt="Dos hojas, un resumen · PTF-110" loading="lazy"><span>Ampliar <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></span></a>
+<figcaption><small>01 / 02 · Importación</small><h3>Dos hojas, un resumen</h3><p>La herramienta acepta archivos .xlsx y .xls. Normaliza fechas y números antes de agrupar los datos por turno y labor.</p></figcaption></figure>
+<figure id="vista-2" class="" data-tab="Revisión">
+<a class="shot" href="../studio/figuras/revision.svg" aria-label="Ampliar Revisión"><img src="../studio/figuras/revision.svg" alt="Una fila por revisar · PTF-110" loading="lazy"><span>Ampliar <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></span></a>
+<figcaption><small>02 / 02 · Revisión</small><h3>Una fila por revisar</h3><p>Los controles buscan duplicados, diferencias de horómetro y discrepancias en las fórmulas. El detalle permite volver al registro antes de dar por válido el total.</p></figcaption></figure>
+</div></div></section>
+<section class="wrap tech" id="arquitectura"><small class="label">Ficha técnica</small><h2>Procesamiento local<span>.</span></h2><div class="layers"><article><small>01 / Entrada</small><h3>SheetJS</h3><p>Lee las hojas de Excel en el navegador para trabajar con el archivo local.</p></article>
+<article><small>02 / Proceso</small><h3>TypeScript y Vitest</h3><p>Las reglas normalizan los registros y permiten probar la detección de inconsistencias.</p></article>
+<article><small>03 / Resultados</small><h3>React y ECharts</h3><p>El tablero combina indicadores, filtros y el detalle de cada turno.</p></article>
+</div><details id="aporte"><summary>Mi aporte al proyecto</summary><p>Definí el proceso de importación, diseñé el tablero e implementé las reglas de calidad y la revisión por turno.</p><p>Desarrollé el proyecto de forma individual con apoyo de herramientas de programación asistida por IA y asumí la responsabilidad técnica.</p></details>
+<details id="validacion" open><summary>¿Cómo lo validé?</summary><p>Con un Excel sintético de 12 registros comprobé los totales de 186 taladros y 566,9 metros. Se detectó una fila por revisar. La compilación y las diez pruebas de privacidad pasaron.</p></details>
+</section><section class="end"><div class="wrap"><h2>¿Qué hojas cruzas a mano<span>?</span></h2><p>Cuéntame qué dato necesitas comprobar antes de enviar tu próximo reporte.</p>
+<a class="btn" href="../#contacto">Hablar con Samuel <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(-45 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+</div></section>
+</main>
+<footer class="wrap line"><a href="../#proyectos"><svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(180 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg> Proyectos</a><a href="ecoregistro.html">Siguiente · EcoRegistro <svg aria-hidden="true" width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path transform="rotate(0 12 12)" d="M3 12h18m-8-8 8 8-8 8"/></svg></a></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+<div class="tools"><strong id="viewer-title">Vista</strong><button id="zoom" aria-pressed="false">Ampliar</button><form method="dialog"><button autofocus>Cerrar</button></form></div>
+<div class="viewport" tabindex="0" role="region" aria-label="Vista ampliable"><img alt="Detalle del sistema"></div>
+</dialog>
+</body></html>

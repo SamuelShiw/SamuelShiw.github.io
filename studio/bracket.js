@@ -1,5 +1,4 @@
 (()=>{
- document.querySelector('footer a[href="lithos-v3.html"]')?.setAttribute("href","../#lithos-v3");
  const slides=[...document.querySelectorAll('.slides figure')];
  const tabs=document.querySelector('.tabs'),controls=document.querySelector('.controls');
  const viewer=document.querySelector('dialog'),image=viewer.querySelector('img');
@@ -56,7 +55,7 @@
  function restore(){
    const index=slides.findIndex(s=>'#'+s.id===location.hash);
    if(index>=0){select(index,false);tour.scrollIntoView()}
-   else if(location.hash==='#bracket-validacion'||location.hash==='#bracket-aporte')document.querySelector(location.hash).open=true;
+   else if(location.hash) {const target=document.getElementById(location.hash.slice(1));if(target?.matches("details"))target.open=true;}
  }
  select(0,false);restore();window.addEventListener('hashchange',restore);
  document.querySelector('.cover').onclick=e=>{

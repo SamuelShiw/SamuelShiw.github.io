@@ -102,3 +102,8 @@ summary{font-size:18px}
 @media(max-width:365px){#nav-primary img{width:85px}#nav-primary{gap:9px}.tools strong{font-size:11px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.hero>*,figure:not([hidden]),dialog[open]{animation:in .5s both}@keyframes in{from{opacity:0;transform:translateY(12px)}}}
 svg{vertical-align:middle;display:inline-block}.controls button{display:grid;place-items:center}.tabs a{-webkit-tap-highlight-color:transparent}
+@media(prefers-reduced-motion:reduce){
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
+  .cover img,.btn{transition:none}
+}
+.viewport.large img{min-width:130%;align-self:start}
