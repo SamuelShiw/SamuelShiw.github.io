@@ -134,7 +134,7 @@ function showCase(p){
     <div class="story"><div><h3>${p.question}</h3><p>${p.context}</p></div>
     <div><h3>Mi aporte</h3><p>${p.decision}</p></div></div>
     <ul class="tools">${p.stack.split(' · ').map(s=>'<li>'+s+'</li>').join('')}</ul>
-    <div class="actions"><a class="pill" href="https://jmael.me/projects/${p.id}.html">Ficha técnica ${arrow}</a><a class="plain" href="#${next.id}">Siguiente · ${next.name}<svg><use href="#arrow"/></svg></a></div>
+    <div class="actions"><a class="pill" href="https://jmael.me/projects/${p.id}.html?v=5201">Ficha técnica ${arrow}</a><a class="plain" href="#${next.id}">Siguiente · ${next.name}<svg><use href="#arrow"/></svg></a></div>
     </div></article>`;
   if(!p.shots)return;
   drawShot();
