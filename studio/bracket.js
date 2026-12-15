@@ -1,4 +1,5 @@
 (()=>{
+ document.querySelector('footer a[href="lithos-v3.html"]')?.setAttribute("href","../#lithos-v3");
  const slides=[...document.querySelectorAll('.slides figure')];
  const tabs=document.querySelector('.tabs'),controls=document.querySelector('.controls');
  const viewer=document.querySelector('dialog'),image=viewer.querySelector('img');
