@@ -213,11 +213,12 @@ $('#menu').onclick=()=>menu(!$('#nav').classList.contains('open'));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#nav').classList.contains('open')){menu(false);$('#menu').focus()}});
 document.addEventListener('click',e=>{
   if(!e.target.closest('#menu'))menu(false);
-  const link=e.target.closest('.card,.row,.movie,.offers a[href="#bracket"],.offers a[href="#helpmetechbot"],.case a[href^="#"]');
+  const link=e.target.closest('.card,.row,.movie,.offers a[data-case],.case a[href^="#"]');
   if(!link||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
   e.preventDefault();
-  if(detail.open)history.replaceState(history.state,'',link.hash);
-  else history.pushState({portfolio:true},'',link.hash);
+  const dest=link.dataset.case ? "#"+link.dataset.case : link.hash;
+  if(detail.open)history.replaceState(history.state,'',dest);
+  else history.pushState({portfolio:true},'',dest);
   route();
 });
 window.addEventListener('hashchange',route);
