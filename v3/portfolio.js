@@ -53,9 +53,9 @@ const projects = [
   }
 ];
 const films=[
-  ['pulso','Pulso','00:15','Un punto rojo se expande en ondas y se transforma en una figura de luz.'],
-  ['tiempo','Tiempo','00:25','Una cuenta regresiva se convierte en relojes, fotos y recuerdos que se disuelven.'],
-  ['ruido','Ruido','00:30','Las notificaciones llenan la pantalla hasta que el ruido cede ante el mar.']
+  {slug:'una-vez',name:'Una Vez',credit:'Bad Bunny × Mora',duration:'0:30'},
+  {slug:'netflix',name:'Netflix',credit:'Comercial conceptual',duration:'0:20'},
+  {slug:'whatsapp',name:'WhatsApp',credit:'Comercial conceptual',duration:'0:15'}
 ];
 const $=selector=>document.querySelector(selector);
 const arrow='<svg class="ne" aria-hidden="true"><use href="#arrow"/></svg>';
@@ -75,8 +75,15 @@ for(const p of projects){
     $('#archive').append(link);
   }
 }
-films.forEach(([slug,name,duration,desc],i)=>{
-  $('#films').insertAdjacentHTML('beforeend','<a class="movie" href="#'+slug+'"><span class="visual"><img src="v3/media/0'+(i+1)+'.webp" alt="" loading="lazy"><span class="round"><svg><use href="#play"/></svg></span></span><span class="caption"><strong>'+name+'.exe</strong><small>00'+(i+1)+' · '+duration+'</small></span></a>');
+films.forEach(({slug,name,credit,duration})=>{
+  $('#films').insertAdjacentHTML('beforeend',`
+    <a class="movie" href="#${slug}">
+      <span class="visual">
+        <img src="v3/media/${slug}.webp" alt="" loading="lazy" width="960" height="540">
+        <span class="round"><svg><use href="#play"/></svg></span>
+      </span>
+      <span class="caption"><span><strong>${name}</strong><small>${credit}</small></span><small>${duration}</small></span>
+    </a>`);
 });
 function controls(){
   $('#prev').disabled=rail.scrollLeft<=2;
@@ -169,7 +176,7 @@ function dismiss(){
 function route(){
   const hash=location.hash.slice(1);
   current=projects.find(p=>p.id===hash);
-  const index=films.findIndex(f=>f[0]===hash);
+  const index=films.findIndex(f=>f.slug===hash);
   zoomed=false;slide=0;
   $('.dismiss').setAttribute('aria-label','Cerrar');
   if(!current&&index<0){
@@ -181,8 +188,9 @@ function route(){
   if(!detail.open)oldFocus=document.activeElement;
   if(current)showCase(current);
   else{
-    const n=index+1;
-    inside.innerHTML=`<video controls playsinline preload="metadata" poster="v3/media/0${n}.webp" src="v3/media/0${n}.mp4" aria-label="${films[index][3]}"></video><h2 class="film-title" id="name">00${n} · ${films[index][1]}.exe</h2>`;
+    const {slug,name,credit}=films[index];
+    inside.innerHTML=`<h2 class="film-title" id="name">${name} · ${credit}</h2>
+      <video controls playsinline preload="metadata" poster="v3/media/${slug}.webp" src="v3/media/${slug}.mp4" aria-labelledby="name"></video>`;
   }
   if(!detail.open)detail.showModal();
   detail.scrollTop=0;
